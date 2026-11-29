@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:35:54.917Z",
+  "updated": "2026-11-29T21:50:59.829Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -113,6 +113,46 @@
     }
   ],
   "items": [
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33556",
+      "date": "2026-11-29T21:02:10.000Z",
+      "excerpt": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply…"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "date": "2026-11-29T18:49:02.000Z",
+      "excerpt": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first…"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "date": "2026-11-29T18:15:41.000Z",
+      "excerpt": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog ."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "date": "2026-11-29T15:16:42.000Z",
+      "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "date": "2026-11-29T14:20:29.000Z",
+      "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]"
+    },
     {
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/",
@@ -240,22 +280,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
       "date": "2026-11-27T15:09:40.000Z",
       "excerpt": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "date": "2026-11-27T15:00:10.000Z",
-      "excerpt": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks.…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "date": "2026-11-27T14:22:06.000Z",
-      "excerpt": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]"
     },
     {
       "source": "The Record",
@@ -826,14 +850,6 @@
       "excerpt": "Authorities say a hard drive in the possession of Hektor Avdyli contained millions of payment card numbers. The post Indicted Kosovo credit card theft suspect extradited to US appeared first on CyberScoop ."
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job",
-      "link": "https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/",
-      "date": "2026-11-23T16:59:03.000Z",
-      "excerpt": "After a brief stint as acting director, Davies will become the pick to succeed Sean Cairncross and National Cyber Director Clayton will do double duty. The post Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job appeared first on…"
-    },
-    {
       "source": "Schneier on Security",
       "sourceUrl": "https://www.schneier.com/",
       "title": "Humans Have Rights. Machines Do Not.",
@@ -896,14 +912,6 @@
       "link": "https://danielmiessler.com/blog/humans-stepping-down-2027?utm_source=rss&utm_medium=feed&utm_campaign=website",
       "date": "2026-11-22T23:15:00.000Z",
       "excerpt": "A purple machine stands alone on the top block of a stone podium while a guitarist steps down past the medal he left behind, and two people laugh over a chess game on the lowest block/images/humans-stepping-down-2027.webp/images/humans-stepping-down-2027.webp I’m realizing that…"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33530",
-      "date": "2026-11-22T18:40:18.000Z",
-      "excerpt": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023."
     }
   ]
 }
