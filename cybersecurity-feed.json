@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:07:04.965Z",
+  "updated": "2026-12-04T22:37:59.239Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -114,6 +114,126 @@
   ],
   "items": [
     {
+      "source": "Schneier on Security",
+      "sourceUrl": "https://www.schneier.com/",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "2026-12-04T22:03:12.000Z",
+      "excerpt": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "date": "2026-12-04T21:56:42.000Z",
+      "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "date": "2026-12-04T21:00:00.000Z",
+      "excerpt": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "date": "2026-12-04T20:39:25.000Z",
+      "excerpt": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+    },
+    {
+      "source": "Ars Technica Security",
+      "sourceUrl": "https://arstechnica.com/security/",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "date": "2026-12-04T20:09:20.000Z",
+      "excerpt": "Google is suddenly hitting the gas on post-quantum HTTPS."
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+      "link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+      "date": "2026-12-04T19:21:23.000Z",
+      "excerpt": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities. The post Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients appeared first on CyberScoop ."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "date": "2026-12-04T19:18:19.000Z",
+      "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "date": "2026-12-04T18:09:49.000Z",
+      "excerpt": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+      "link": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+      "date": "2026-12-04T17:40:19.000Z",
+      "excerpt": "Some former government experts suggested the moves are more about preparing for future uncertainty than responding to a current or significant break in encryption. The post NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "date": "2026-12-04T17:30:00.000Z",
+      "excerpt": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment."
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "link": "https://isc.sans.edu/diary/rss/33576",
+      "date": "2026-12-04T17:26:31.000Z",
+      "excerpt": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#x26;#39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "DoorDash says AI tools used to steal user data",
+      "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "date": "2026-12-04T16:47:00.000Z",
+      "excerpt": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "date": "2026-12-04T16:25:19.000Z",
+      "excerpt": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "date": "2026-12-04T16:16:11.000Z",
+      "excerpt": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according…"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "date": "2026-12-04T15:13:53.000Z",
+      "excerpt": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities…"
+    },
+    {
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -128,6 +248,14 @@
       "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
       "date": "2026-12-04T15:00:00.000Z",
       "excerpt": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "date": "2026-12-04T15:00:00.000Z",
+      "excerpt": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices."
     },
     {
       "source": "Infosecurity Magazine",
@@ -154,6 +282,14 @@
       "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
     },
     {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "date": "2026-12-04T14:14:58.000Z",
+      "excerpt": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
+    },
+    {
       "source": "The Record",
       "sourceUrl": "https://therecord.media/",
       "title": "Polish public health institute restricts IT access after cyber incident",
@@ -170,14 +306,6 @@
       "excerpt": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "link": "https://therecord.media/cryptography-google-chrome-security",
-      "date": "2026-12-04T14:00:00.000Z",
-      "excerpt": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities."
-    },
-    {
       "source": "Help Net Security",
       "sourceUrl": "https://www.helpnetsecurity.com/",
       "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
@@ -192,14 +320,6 @@
       "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
       "date": "2026-12-04T13:18:36.000Z",
       "excerpt": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek ."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-      "link": "https://therecord.media/china-hackers-russia-belarus",
-      "date": "2026-12-04T13:15:00.000Z",
-      "excerpt": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said."
     },
     {
       "source": "BleepingComputer",
@@ -370,28 +490,12 @@
       "excerpt": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek ."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "date": "2026-12-04T08:38:40.000Z",
-      "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
-    },
-    {
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
       "date": "2026-12-04T08:02:45.000Z",
       "excerpt": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek ."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "date": "2026-12-04T07:37:14.000Z",
-      "excerpt": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
     },
     {
       "source": "Help Net Security",
@@ -432,14 +536,6 @@
       "link": "https://isc.sans.edu/diary/rss/33574",
       "date": "2026-12-04T02:30:12.000Z",
       "excerpt": ""
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "date": "2026-12-04T01:08:48.000Z",
-      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
     },
     {
       "source": "Unit 42",
@@ -498,22 +594,6 @@
       "excerpt": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works."
     },
     {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "date": "2026-12-03T20:50:06.000Z",
-      "excerpt": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "date": "2026-12-03T20:18:00.000Z",
-      "excerpt": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook."
-    },
-    {
       "source": "Ars Technica Security",
       "sourceUrl": "https://arstechnica.com/security/",
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
@@ -530,22 +610,6 @@
       "excerpt": "NSO has long denied having any operational or access role with its Pegasus spyware. The post Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping appeared first on CyberScoop ."
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "date": "2026-12-03T18:23:43.000Z",
-      "excerpt": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no…"
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "link": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "date": "2026-12-03T17:45:00.000Z",
-      "excerpt": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
@@ -560,14 +624,6 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
       "date": "2026-12-03T17:00:00.000Z",
       "excerpt": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog ."
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "date": "2026-12-03T16:51:28.000Z",
-      "excerpt": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek ."
     },
     {
       "source": "Graham Cluley",
@@ -616,14 +672,6 @@
       "link": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
       "date": "2026-12-03T10:45:00.000Z",
       "excerpt": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool"
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-      "date": "2026-12-03T09:00:00.000Z",
-      "excerpt": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
     },
     {
       "source": "Securelist",
@@ -704,14 +752,6 @@
       "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "date": "2026-12-02T23:00:38.000Z",
       "excerpt": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 ."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "date": "2026-12-02T21:57:23.000Z",
-      "excerpt": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
     },
     {
       "source": "CyberScoop",
@@ -866,52 +906,12 @@
       "excerpt": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data. The post Bipartisan lawmakers press ID verification companies on Nexus breach appeared first on CyberScoop ."
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
-      "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
-      "date": "2026-12-01T14:53:36.000Z",
-      "excerpt": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop ."
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-      "link": "https://isc.sans.edu/diary/rss/33564",
-      "date": "2026-12-01T13:13:06.000Z",
-      "excerpt": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual…"
-    },
-    {
       "source": "Schneier on Security",
       "sourceUrl": "https://www.schneier.com/",
       "title": "A Three-Point Plan for AI Regulation",
       "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
       "date": "2026-12-01T12:02:04.000Z",
       "excerpt": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a…"
-    },
-    {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "Exploits and vulnerabilities in Q3 2026",
-      "link": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
-      "date": "2026-12-01T10:00:35.000Z",
-      "excerpt": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools."
-    },
-    {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
-      "link": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
-      "date": "2026-12-01T09:00:00.000Z",
-      "excerpt": "Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands. The post Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware appeared first on CyberScoop ."
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "The State of Ransomware in Enterprise 2026",
-      "link": "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026",
-      "date": "2026-12-01T00:00:00.000Z",
-      "excerpt": "Insights from 1,097 IT and cybersecurity leaders at enterprise organizations (1,001–5,000 employees) across 17 countries whose organizations were hit by ransomware in the past year."
     }
   ]
 }
