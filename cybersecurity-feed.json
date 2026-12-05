@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:32:04.281Z",
+  "updated": "2026-12-05T22:23:36.607Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -116,6 +116,54 @@
     {
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "date": "2026-12-05T20:33:30.000Z",
+      "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "date": "2026-12-05T19:29:11.000Z",
+      "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "date": "2026-12-05T18:48:22.000Z",
+      "excerpt": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek ."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "date": "2026-12-05T18:12:30.000Z",
+      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05T17:28:53.000Z",
+      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "date": "2026-12-05T15:05:15.000Z",
+      "excerpt": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
       "date": "2026-12-05T14:10:19.000Z",
@@ -226,6 +274,22 @@
       "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
     },
     {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "date": "2026-12-04T18:59:17.000Z",
+      "excerpt": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "date": "2026-12-04T18:15:04.000Z",
+      "excerpt": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
+    },
+    {
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -330,14 +394,6 @@
       "excerpt": "F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with…"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "date": "2026-12-04T14:15:23.000Z",
-      "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
-    },
-    {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
       "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
@@ -378,14 +434,6 @@
       "excerpt": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek ."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "date": "2026-12-04T13:05:24.000Z",
-      "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
-    },
-    {
       "source": "Help Net Security",
       "sourceUrl": "https://www.helpnetsecurity.com/",
       "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
@@ -402,14 +450,6 @@
       "excerpt": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit…"
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "date": "2026-12-04T12:02:04.000Z",
-      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the…"
-    },
-    {
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -424,14 +464,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
       "date": "2026-12-04T11:43:14.000Z",
       "excerpt": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "date": "2026-12-04T11:36:14.000Z",
-      "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like…"
     },
     {
       "source": "SecurityWeek",
@@ -464,14 +496,6 @@
       "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "date": "2026-12-04T10:51:24.000Z",
       "excerpt": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek ."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "date": "2026-12-04T10:50:25.000Z",
-      "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
     },
     {
       "source": "SecurityWeek",
@@ -520,14 +544,6 @@
       "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
       "date": "2026-12-04T08:54:17.000Z",
       "excerpt": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek ."
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "date": "2026-12-04T08:02:45.000Z",
-      "excerpt": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek ."
     },
     {
       "source": "Help Net Security",
@@ -584,22 +600,6 @@
       "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
       "date": "2026-12-03T22:27:31.000Z",
       "excerpt": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "date": "2026-12-03T21:47:22.000Z",
-      "excerpt": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-      "date": "2026-12-03T21:23:04.000Z",
-      "excerpt": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works."
     },
     {
       "source": "Ars Technica Security",
