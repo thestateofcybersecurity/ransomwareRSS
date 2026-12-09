@@ -5,8 +5,360 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 02:47:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:02:10 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools</title>
+      <link>https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/</link>
+      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
+      <description>Planted log entries could trick AI coding assistants into sending Kong credentials to attackers (via Infosecurity Magazine)</description>
+    </item>
+    <item>
+      <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
+      <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:52:58 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
+      <guid isPermaLink="false">https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</guid>
+      <pubDate>Wed, 09 Dec 2026 15:41:45 GMT</pubDate>
+      <source url="https://www.darkreading.com/">Dark Reading</source>
+      <description>Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&#39;re not looking. (via Dark Reading)</description>
+    </item>
+    <item>
+      <title>NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)</title>
+      <link>https://isc.sans.edu/diary/rss/33592</link>
+      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33592</guid>
+      <pubDate>Wed, 09 Dec 2026 15:34:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
+      <description>EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW. (via SANS Internet Storm Center)</description>
+    </item>
+    <item>
+      <title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and… (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</title>
+      <link>https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</guid>
+      <pubDate>Wed, 09 Dec 2026 14:54:01 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library&#39;s maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:46:05 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Woolworths halts online shopping after second cyberattack, customer data offered on dark web</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:42:03 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>A second cyber security incident in four days has forced Australian retail giant Woolworths to shut down online shopping and its Everyday Rewards loyalty program. Last week, the company disclosed that cyber criminals had accessed a customer database holding about 14 million… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Zenity runs AI agent skills in a sandbox to catch malicious behavior</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:38:06 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Cobalt Strike Returns Online After AI-Driven Cyber Incident</title>
+      <link>https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/</link>
+      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
+      <description>Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident (via Infosecurity Magazine)</description>
+    </item>
+    <item>
+      <title>New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs</title>
+      <link>https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</guid>
+      <pubDate>Wed, 09 Dec 2026 14:27:04 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
+      <link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:23:45 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>StormStealer Infostealer Hides Payload Inside Playable MP4 Video</title>
+      <link>https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</link>
+      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
+      <description>StormStealer pulls its final stage from a video that plays as a short black clip (via Infosecurity Magazine)</description>
+    </item>
+    <item>
+      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
+      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</guid>
+      <pubDate>Wed, 09 Dec 2026 13:59:31 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Japanese opposition party discloses data breach affecting hundreds of members</title>
+      <link>https://therecord.media/japan-cyberattack-political-party</link>
+      <guid isPermaLink="false">https://therecord.media/japan-cyberattack-political-party</guid>
+      <pubDate>Wed, 09 Dec 2026 13:45:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system. (via The Record)</description>
+    </item>
+    <item>
+      <title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
+      <link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</guid>
+      <pubDate>Wed, 09 Dec 2026 13:39:14 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find</title>
+      <link>https://therecord.media/china-anthropic-mythos-kimi</link>
+      <guid isPermaLink="false">https://therecord.media/china-anthropic-mythos-kimi</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute. (via The Record)</description>
+    </item>
+    <item>
+      <title>Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:50:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious repositories across… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:43:36 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
+      <link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:41:11 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
+      <link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:40:00 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Zscaler gives security teams a way to retrace AI agent actions after an incident</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:35:51 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Sophos offers kernel-level security monitoring to Linux appliance manufacturers</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:26:26 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:17:15 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html</link>
+      <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:03:32 GMT</pubDate>
+      <source url="https://www.schneier.com/">Schneier on Security</source>
+      <description>This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our… (via Schneier on Security)</description>
+    </item>
+    <item>
+      <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:56:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</title>
+      <link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:41:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
+      <link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:21 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>The Top 5 Predictions for AI Penetration Testing in 2027</title>
+      <link>https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure</title>
+      <link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:26:24 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts</title>
+      <link>https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:07:42 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. &quot;The attackers… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Emperador ransomware uses new SystemKiller tool to disable security</title>
+      <link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Emerging ransomware gang uses custom tool to take out security software</title>
+      <link>https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/</link>
+      <guid isPermaLink="false">https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://cyberscoop.com/">CyberScoop</source>
+      <description>Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec. The post Emerging ransomware gang uses custom tool to take out security software appeared first on CyberScoop . (via CyberScoop)</description>
+    </item>
+    <item>
+      <title>Post-quantum cryptography is not the finish line</title>
+      <link>https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/</link>
+      <guid isPermaLink="false">https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://cyberscoop.com/">CyberScoop</source>
+      <description>The post-quantum shift should be a mandate to build cryptographic systems that can change again. The post Post-quantum cryptography is not the finish line appeared first on CyberScoop . (via CyberScoop)</description>
+    </item>
+    <item>
+      <title>Cyberattacks Hit Several Munich Re Group Companies</title>
+      <link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:54:02 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:50:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Microsoft fixes boot issues caused by recent Windows updates</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:44:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>UK Government Unveils National Cyber Action Plan with Urgent Call to Action</title>
+      <link>https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/</link>
+      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:35:00 GMT</pubDate>
+      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
+      <description>The UK&#39;s National Cyber Action Plan includes ransomware payment ban and legislative reforms (via Infosecurity Magazine)</description>
+    </item>
+    <item>
+      <title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
+      <link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:11:10 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:37 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft&#39;s Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access… (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days</title>
+      <link>https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/</link>
+      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
+      <description>Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year&#39;s total security fixes beyond 6600 (via Infosecurity Magazine)</description>
+    </item>
+    <item>
+      <title>SAP patches max severity flaws in Commerce Cloud, API Gateway</title>
+      <link>https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:25:38 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers</title>
+      <link>https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:04:21 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server&#39;s memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application&#39;s… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</title>
+      <link>https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html</guid>
+      <pubDate>Wed, 09 Dec 2026 06:42:54 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as… (via The Hacker News)</description>
+    </item>
     <item>
       <title>ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)</title>
       <link>https://isc.sans.edu/diary/rss/33590</link>
@@ -32,12 +384,28 @@
       <description>Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read… (via Krebs on Security)</description>
     </item>
     <item>
-      <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:56:57 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...] (via BleepingComputer)</description>
+      <title>UK launches long-delayed National Cyber Action Plan</title>
+      <link>https://therecord.media/uk-national-cyber-action-plan</link>
+      <guid isPermaLink="false">https://therecord.media/uk-national-cyber-action-plan</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures. (via The Record)</description>
+    </item>
+    <item>
+      <title>The VERDICT is in: Sophos at Black Hat Europe 2026</title>
+      <link>https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</link>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://news.sophos.com/">Sophos News</source>
+      <description>Sophos researcher to present demo of an LLM-driven autonomous pentesting agent (via Sophos News)</description>
+    </item>
+    <item>
+      <title>An Inkling that looped transformers change the game for Mini Thinking Machines</title>
+      <link>https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</link>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://news.sophos.com/">Sophos News</source>
+      <description>This article was first posted on LinkedIn. (via Sophos News)</description>
     </item>
     <item>
       <title>Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes</title>
@@ -48,28 +416,12 @@
       <description>December&#39;s release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot; (via Dark Reading)</description>
     </item>
     <item>
-      <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
-      <pubDate>Tue, 08 Dec 2026 22:26:09 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
       <title>Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)</title>
       <link>https://isc.sans.edu/diary/rss/33588</link>
       <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33588</guid>
       <pubDate>Tue, 08 Dec 2026 22:19:54 GMT</pubDate>
       <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
       <description>Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases… (via SANS Internet Storm Center)</description>
-    </item>
-    <item>
-      <title>AGCO cyberattack disrupts manufacturing, delays customer orders</title>
-      <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</guid>
-      <pubDate>Tue, 08 Dec 2026 21:55:55 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...] (via BleepingComputer)</description>
     </item>
     <item>
       <title>Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem</title>
@@ -104,28 +456,12 @@
       <description>On a stone ledge, a man strains at a lever inside a breaking cage of gears and scaffolding, while a giant purple robot kneels toward a second man who holds up a picture of the building he… (via Daniel Miessler)</description>
     </item>
     <item>
-      <title>ExtendThemes supply chain attack creates rogue WordPress admins</title>
-      <link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</guid>
-      <pubDate>Tue, 08 Dec 2026 20:55:48 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
       <title>Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation</title>
       <link>https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/</link>
       <guid isPermaLink="false">https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/</guid>
       <pubDate>Tue, 08 Dec 2026 20:49:55 GMT</pubDate>
       <source url="https://cyberscoop.com/">CyberScoop</source>
       <description>Microsoft’s December Patch Tuesday addresses 1,329 vulnerabilities across its product lines, including two that the company says show signs of active exploitation, according to its Security Response Center. The release also fixes two vulnerabilities that were publicly known… (via CyberScoop)</description>
-    </item>
-    <item>
-      <title>Microsoft releases Windows 10 KB5134642 extended security update</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:55:16 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>Microsoft released the Windows 10 KB5134642 extended security update, which includes this month&#39;s December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...] (via BleepingComputer)</description>
     </item>
     <item>
       <title>UN refugee agency pleads with hackers not to release health data of 140,000 people</title>
@@ -142,14 +478,6 @@
       <pubDate>Tue, 08 Dec 2026 19:44:47 GMT</pubDate>
       <source url="https://arstechnica.com/security/">Ars Technica Security</source>
       <description>Executive floats pre-release testing or halting of models &quot;deemed too dangerous.&quot; (via Ars Technica Security)</description>
-    </item>
-    <item>
-      <title>Texas Workforce Commission down for days amid account hijack reports</title>
-      <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:34:56 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing &quot;emergency maintenance.&quot; The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses,… (via BleepingComputer)</description>
     </item>
     <item>
       <title>EU votes Wednesday on sanctions against Iran over French fridge hacks</title>
@@ -176,30 +504,6 @@
       <description>CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House&#39;s stopgap spending bill. (via The Record)</description>
     </item>
     <item>
-      <title>Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:03:53 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>Today is Microsoft&#39;s December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
-      <title>Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
-      <link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</guid>
-      <pubDate>Tue, 08 Dec 2026 18:58:50 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>New macOS malware hides remote access behind virtual display</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
-      <pubDate>Tue, 08 Dec 2026 18:55:03 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
       <title>Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond</title>
       <link>https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast</link>
       <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast</guid>
@@ -214,46 +518,6 @@
       <pubDate>Tue, 08 Dec 2026 18:14:31 GMT</pubDate>
       <source url="https://cyberscoop.com/">CyberScoop</source>
       <description>CyberScoop is first to report on the letter sent to the Senate panel that will vet her nomination this week. The post Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote appeared first on CyberScoop . (via CyberScoop)</description>
-    </item>
-    <item>
-      <title>Australian postal service hack impacts 5 million, exposes employee salary and investment data</title>
-      <link>https://therecord.media/australia-post-hacked-employee-customer-data-breached</link>
-      <guid isPermaLink="false">https://therecord.media/australia-post-hacked-employee-customer-data-breached</guid>
-      <pubDate>Tue, 08 Dec 2026 18:08:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>Australia Post&#39;s current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names. (via The Record)</description>
-    </item>
-    <item>
-      <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
-      <link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</guid>
-      <pubDate>Tue, 08 Dec 2026 16:41:03 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &quot;tries to trick AI coding agents into pushing their codebases… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
-      <link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:29:40 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</title>
-      <link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp;… (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack</title>
-      <link>https://therecord.media/agco-agriculture-company-ptx-hacked</link>
-      <guid isPermaLink="false">https://therecord.media/agco-agriculture-company-ptx-hacked</guid>
-      <pubDate>Tue, 08 Dec 2026 15:45:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November. (via The Record)</description>
     </item>
     <item>
       <title>Mirai&#39;s IoT/OT Threat Dominance Exposes Persistent Security Gaps</title>
@@ -280,76 +544,12 @@
       <description>Jamf found Mac malware posing as TradingView that can secretly drive a victim&#39;s logged-in browser (via Infosecurity Magazine)</description>
     </item>
     <item>
-      <title>California lawmakers push aggressive new AI safety legislation</title>
-      <link>https://therecord.media/california-lawmakers-push-ai-safety-legislation</link>
-      <guid isPermaLink="false">https://therecord.media/california-lawmakers-push-ai-safety-legislation</guid>
-      <pubDate>Tue, 08 Dec 2026 15:08:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them. (via The Record)</description>
-    </item>
-    <item>
-      <title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
-      <link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</guid>
-      <pubDate>Tue, 08 Dec 2026 15:02:56 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
       <title>Australia Post Breach Hits Five Million Customers and Staff</title>
       <link>https://www.infosecurity-magazine.com/news/australia-post-breach/</link>
       <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/australia-post-breach/</guid>
       <pubDate>Tue, 08 Dec 2026 14:30:00 GMT</pubDate>
       <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
       <description>Australia Post said details on about five million customers and 335,000 staff were accessed (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>Legion Security extends AI automation from alert triage to exposure management</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:38:28 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack</title>
-      <link>https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html</guid>
-      <pubDate>Tue, 08 Dec 2026 13:31:48 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven &quot;cybersecurity event.&quot; Although an investigation into the incident is ongoing, the company said it believes customer information or… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>DataVisor gives banks real-time control over how they respond to AI agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:29:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>HashiCorp Restricts Software Releases Following Cyberattack</title>
-      <link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:29:32 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident</title>
-      <link>https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html</guid>
-      <pubDate>Tue, 08 Dec 2026 12:50:20 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Cobalt Strike licenses revoked by Fortra after security incident</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:29:35 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as… (via Help Net Security)</description>
     </item>
     <item>
       <title>Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool</title>
@@ -368,140 +568,12 @@
       <description>Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where… (via Schneier on Security)</description>
     </item>
     <item>
-      <title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
-      <link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026</title>
-      <link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:53:13 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>P0 Security lets teams test AI agent access policies before enforcement</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:46:16 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent failures, including the… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>5 AI Attacks of 2026: What to Test on Your Website Now</title>
-      <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</guid>
-      <pubDate>Tue, 08 Dec 2026 11:39:46 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Woolworths Australia Website Offline Following Suspected Cyber Incident</title>
-      <link>https://www.infosecurity-magazine.com/news/woolworths-australia-website/</link>
-      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/woolworths-australia-website/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:30:00 GMT</pubDate>
-      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
-      <description>Woolworths has taken its website offline and paused its loyalty program following a suspected cyber-attack, with investigations ongoing (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>iProov adds verified human approval for high-risk AI agent actions</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:26:49 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw</title>
-      <link>https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</guid>
-      <pubDate>Tue, 08 Dec 2026 11:20:18 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user&#39;s service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Arctic Wolf’s new review helps security teams assess quantum risk</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:18:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>Arctic Wolf has announced the Quantum Computing Preparedness Review, a new posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC). As advances in quantum computing continue and federal agencies call… (via Help Net Security)</description>
-    </item>
-    <item>
       <title>Iranian hacking group displays bomb threats on US jail inmates’ tablets</title>
       <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail</link>
       <guid isPermaLink="false">https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail</guid>
       <pubDate>Tue, 08 Dec 2026 11:18:25 GMT</pubDate>
       <source url="https://grahamcluley.com/">Graham Cluley</source>
       <description>An Iran-linked hacking group has displayed bomb threats on inmates&#39; tablets in US jails, and handed over 130GB of allegedly stolen data, including private calls, text messages and body-camera footage. Read more in my article on the Hot for Security blog. (via Graham Cluley)</description>
-    </item>
-    <item>
-      <title>WhatsApp rolls out Scam Alerts to flag scam-like messages from non-contacts</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:07:30 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>WhatsApp began rolling out Scam Alert, following a limited beta announced in August. The optional feature checks incoming messages from people outside a user’s contacts and warns the recipient when a message resembles a known scam. A warning pauses the chat and gives the… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</title>
-      <link>https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:50:20 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared… (via SecurityWeek)</description>
-    </item>
-    <item>
-      <title>Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec</title>
-      <link>https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html</guid>
-      <pubDate>Tue, 08 Dec 2026 10:49:13 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>LG Energy Recovers After Cyber-Attack Forced Global Shutdown</title>
-      <link>https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/</link>
-      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:30:00 GMT</pubDate>
-      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
-      <description>LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:39:44 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>South African Port Giant Transnet Reboots After Malware Incident</title>
-      <link>https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/</link>
-      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:00 GMT</pubDate>
-      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
-      <description>Transnet declared a major incident impacting its NAVIS terminal operating system (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack</title>
-      <link>https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html</guid>
-      <pubDate>Tue, 08 Dec 2026 08:48:17 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker&#39;s own automation accounts were used to run… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved</title>
-      <link>https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:44:42 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&#39;s likely a scam. Scam Alert &quot;warns you when a message from someone you don&#39;t know might be a scam,&quot; WhatsApp said in a blog post. &quot;Scam Alert… (via The Hacker News)</description>
     </item>
     <item>
       <title>Weekly Update 533: The LifeStance Breach</title>
@@ -592,14 +664,6 @@
       <description>All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to… (via SANS Internet Storm Center)</description>
     </item>
     <item>
-      <title>FBI: Artex Won&#39;t Wait for Human-Speed Containment Measures</title>
-      <link>https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures</link>
-      <guid isPermaLink="false">https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures</guid>
-      <pubDate>Mon, 07 Dec 2026 21:35:47 GMT</pubDate>
-      <source url="https://www.darkreading.com/">Dark Reading</source>
-      <description>A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks. (via Dark Reading)</description>
-    </item>
-    <item>
       <title>One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)</title>
       <link>https://isc.sans.edu/diary/rss/33582</link>
       <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33582</guid>
@@ -624,44 +688,12 @@
       <description>The FBI, Thai police and the private sector teamed up in a region of the world where much scam center activity is centered. The post Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections appeared first on CyberScoop . (via CyberScoop)</description>
     </item>
     <item>
-      <title>HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault</title>
-      <link>https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/</link>
-      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:04:00 GMT</pubDate>
-      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
-      <description>HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic Find Weaknesses in Internet Cryptography</title>
-      <link>https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/</link>
-      <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://www.infosecurity-magazine.com/">Infosecurity Magazine</source>
-      <description>OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256 (via Infosecurity Magazine)</description>
-    </item>
-    <item>
-      <title>Apereo hacks show how hard an experienced hacker can go with open-source AI tools</title>
-      <link>https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/</link>
-      <guid isPermaLink="false">https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://cyberscoop.com/">CyberScoop</source>
-      <description>Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on… (via CyberScoop)</description>
-    </item>
-    <item>
       <title>Privacy Violations in LLMs</title>
       <link>https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html</link>
       <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html</guid>
       <pubDate>Mon, 07 Dec 2026 12:03:20 GMT</pubDate>
       <source url="https://www.schneier.com/">Schneier on Security</source>
       <description>Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer… (via Schneier on Security)</description>
-    </item>
-    <item>
-      <title>The FBI wants machine-speed defense. Can you trust the machine?</title>
-      <link>https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/</link>
-      <guid isPermaLink="false">https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://cyberscoop.com/">CyberScoop</source>
-      <description>Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop . (via CyberScoop)</description>
     </item>
     <item>
       <title>ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)</title>
@@ -710,14 +742,6 @@
       <pubDate>Fri, 04 Dec 2026 20:09:20 GMT</pubDate>
       <source url="https://arstechnica.com/security/">Ars Technica Security</source>
       <description>Google is suddenly hitting the gas on post-quantum HTTPS. (via Ars Technica Security)</description>
-    </item>
-    <item>
-      <title>Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</title>
-      <link>https://isc.sans.edu/diary/rss/33576</link>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33576</guid>
-      <pubDate>Fri, 04 Dec 2026 17:26:31 GMT</pubDate>
-      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
-      <description>About two weeks ago, the &quot;Java4Shell&quot; vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&amp;#x26;#39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of… (via SANS Internet Storm Center)</description>
     </item>
     <item>
       <title>Detecting Police Cars Using Wi-Fi and Bluetooth</title>
@@ -782,30 +806,6 @@
       <pubDate>Thu, 03 Dec 2026 12:07:51 GMT</pubDate>
       <source url="https://www.schneier.com/">Schneier on Security</source>
       <description>We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued… (via Schneier on Security)</description>
-    </item>
-    <item>
-      <title>From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia</title>
-      <link>https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/</link>
-      <guid isPermaLink="false">https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:00:00 GMT</pubDate>
-      <source url="https://securelist.com/">Securelist</source>
-      <description>How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia. (via Securelist)</description>
-    </item>
-    <item>
-      <title>Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/</guid>
-      <pubDate>Thu, 03 Dec 2026 02:34:26 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
-      <description>Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog . (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>Smashing Security podcast #495: How a man woke up from surgery to a text from his knee</title>
-      <link>https://grahamcluley.com/smashing-security-podcast-495/</link>
-      <guid isPermaLink="false">https://grahamcluley.com/smashing-security-podcast-495/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:15:42 GMT</pubDate>
-      <source url="https://grahamcluley.com/">Graham Cluley</source>
-      <description>You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they&#39;d like you to set it up. What exactly did the surgeon put in there? Meanwhile, we look at the cyber attack… (via Graham Cluley)</description>
     </item>
   </channel>
 </rss>
