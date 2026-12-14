@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:38:53.940Z",
+  "updated": "2026-12-14T05:45:17.292Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -116,6 +116,46 @@
     {
       "source": "Help Net Security",
       "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Product showcase: Trustd Mobile monitors network risks and device security",
+      "link": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+      "date": "2026-12-14T05:30:41.000Z",
+      "excerpt": "Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use. Getting started When I opened the app, Trustd asked whether I was connecting to an…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Healthcare’s median ransom payment hits $1.5 million",
+      "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+      "date": "2026-12-14T05:00:12.000Z",
+      "excerpt": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders…"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "link": "https://isc.sans.edu/diary/rss/33620",
+      "date": "2026-12-14T02:00:02.000Z",
+      "excerpt": ""
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "date": "2026-12-13T15:26:13.000Z",
+      "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "date": "2026-12-13T15:02:32.000Z",
+      "excerpt": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
       "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
       "link": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
       "date": "2026-12-13T09:00:12.000Z",
@@ -128,6 +168,14 @@
       "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
       "date": "2026-12-13T06:14:43.000Z",
       "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…"
+    },
+    {
+      "source": "Sophos News",
+      "sourceUrl": "https://news.sophos.com/",
+      "title": "NemesIIS leads to multiple strains of ransomware",
+      "link": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware",
+      "date": "2026-12-13T00:00:00.000Z",
+      "excerpt": "Two Sophos MDR incidents, two unrelated encryptors, one front door"
     },
     {
       "source": "BleepingComputer",
@@ -303,7 +351,7 @@
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
       "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "date": "2026-12-11T18:24:17.000Z",
-      "excerpt": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
+      "excerpt": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say."
     },
     {
       "source": "BleepingComputer",
@@ -328,14 +376,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "date": "2026-12-11T17:48:35.000Z",
       "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "date": "2026-12-11T17:30:58.000Z",
-      "excerpt": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…"
     },
     {
       "source": "Microsoft Security Blog",
@@ -546,28 +586,12 @@
       "excerpt": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works."
     },
     {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
-      "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-      "date": "2026-12-11T09:32:40.000Z",
-      "excerpt": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates configuration…"
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
       "link": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
       "date": "2026-12-11T09:00:00.000Z",
       "excerpt": "ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
-      "link": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
-      "date": "2026-12-11T07:30:11.000Z",
-      "excerpt": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker…"
     },
     {
       "source": "Graham Cluley",
@@ -818,14 +842,6 @@
       "excerpt": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information"
     },
     {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33598",
-      "date": "2026-12-10T10:35:11.000Z",
-      "excerpt": ""
-    },
-    {
       "source": "Google Project Zero",
       "sourceUrl": "https://projectzero.google/",
       "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
@@ -834,28 +850,12 @@
       "excerpt": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these…"
     },
     {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "Two days to domain admin: An ARTEX experiment",
-      "link": "https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment",
-      "date": "2026-12-10T00:00:00.000Z",
-      "excerpt": "In a follow-up to our OpenClaw experiment, we tested ARTEX on the same legacy network"
-    },
-    {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
       "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
       "link": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
       "date": "2026-12-09T22:19:22.000Z",
       "excerpt": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material. Digital rights groups say it will weaken encryption. The post Advocates press Congress to include Stop CSAM Act in defense bill appeared first on CyberScoop ."
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "link": "https://isc.sans.edu/diary/rss/33592",
-      "date": "2026-12-09T18:20:17.000Z",
-      "excerpt": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW."
     },
     {
       "source": "Unit 42",
