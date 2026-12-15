@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:16:30.291Z",
+  "updated": "2026-12-15T21:52:44.309Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -114,12 +114,436 @@
   ],
   "items": [
     {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "date": "2026-12-15T21:06:58.000Z",
+      "excerpt": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "date": "2026-12-15T20:53:52.000Z",
+      "excerpt": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "date": "2026-12-15T20:00:03.000Z",
+      "excerpt": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "date": "2026-12-15T19:31:00.000Z",
+      "excerpt": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar."
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "date": "2026-12-15T19:15:00.000Z",
+      "excerpt": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "date": "2026-12-15T18:26:00.000Z",
+      "excerpt": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+      "link": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+      "date": "2026-12-15T17:51:08.000Z",
+      "excerpt": "The joint action included the unsealing of charges against a Chinese man and sanctions against six companies and two individuals. The post Justice, Treasury strike out at Southeast Asia scam compound abetters appeared first on CyberScoop ."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "date": "2026-12-15T17:46:26.000Z",
+      "excerpt": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "date": "2026-12-15T17:26:33.000Z",
+      "excerpt": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek ."
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "date": "2026-12-15T16:32:56.000Z",
+      "excerpt": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek ."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "date": "2026-12-15T16:22:43.000Z",
+      "excerpt": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "date": "2026-12-15T16:18:25.000Z",
+      "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "date": "2026-12-15T16:11:00.000Z",
+      "excerpt": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "date": "2026-12-15T16:10:25.000Z",
+      "excerpt": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…"
+    },
+    {
+      "source": "Troy Hunt",
+      "sourceUrl": "https://www.troyhunt.com/",
+      "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+      "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "date": "2026-12-15T16:05:21.000Z",
+      "excerpt": "I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering this right as ChatGPT Astra 6.3 dropped and people started…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "date": "2026-12-15T16:00:30.000Z",
+      "excerpt": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+      "link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+      "date": "2026-12-15T16:00:00.000Z",
+      "excerpt": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "date": "2026-12-15T15:01:11.000Z",
+      "excerpt": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…"
+    },
+    {
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com/",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "date": "2026-12-15T15:00:08.000Z",
+      "excerpt": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 ."
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+      "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+      "date": "2026-12-15T15:00:00.000Z",
+      "excerpt": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "date": "2026-12-15T14:27:17.000Z",
+      "excerpt": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+      "date": "2026-12-15T14:24:40.000Z",
+      "excerpt": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "PKWARE offers free data exposure map to guide post-quantum migration",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+      "date": "2026-12-15T14:10:50.000Z",
+      "excerpt": "PKWARE has announced a clear path to quantum-safe encryption for any organization. PKWARE finds the sensitive data that matters most, then its crypto agility architecture protects it with post-quantum algorithms through automated policy across endpoints, file servers, SharePoint…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+      "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "date": "2026-12-15T14:05:00.000Z",
+      "excerpt": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials."
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Aviatrix makes post-quantum encryption the default for cloud connections",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
+      "date": "2026-12-15T14:03:46.000Z",
+      "excerpt": "Aviatrix has announced Aviatrix Cloud Native Security Fabric 10.2, which protects connections inside a cloud, between clouds, and out to the edge with hybrid post-quantum key exchange, on by default. The Cloud Native Security Fabric controls what leaves a workload, controls what…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+      "date": "2026-12-15T14:00:18.000Z",
+      "excerpt": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organization’s cloud and helps…"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+      "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
+      "date": "2026-12-15T13:45:00.000Z",
+      "excerpt": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "link": "https://isc.sans.edu/diary/rss/33626",
+      "date": "2026-12-15T13:33:19.000Z",
+      "excerpt": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "date": "2026-12-15T13:24:51.000Z",
+      "excerpt": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on…"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "date": "2026-12-15T13:19:29.000Z",
+      "excerpt": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek ."
+    },
+    {
+      "source": "Troy Hunt",
+      "sourceUrl": "https://www.troyhunt.com/",
+      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+      "link": "https://www.troyhunt.com/weekly-update-534/",
+      "date": "2026-12-15T13:15:56.000Z",
+      "excerpt": "These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen before, and Australia has undoubtedly been hardest hit. Not deliberately - there's no \"let's target Australia\" agreement between nefarious parties - we're just on the"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+      "date": "2026-12-15T13:14:58.000Z",
+      "excerpt": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning…"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "date": "2026-12-15T12:54:33.000Z",
+      "excerpt": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek ."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "date": "2026-12-15T12:40:00.000Z",
+      "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "date": "2026-12-15T12:35:00.000Z",
+      "excerpt": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+      "date": "2026-12-15T12:33:13.000Z",
+      "excerpt": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds…"
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+      "date": "2026-12-15T12:31:29.000Z",
+      "excerpt": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which…"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "date": "2026-12-15T12:28:46.000Z",
+      "excerpt": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek ."
+    },
+    {
+      "source": "Schneier on Security",
+      "sourceUrl": "https://www.schneier.com/",
+      "title": "AI Recovers Typing from Audio",
+      "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "date": "2026-12-15T12:03:49.000Z",
+      "excerpt": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone."
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Webinar Today: Testing and Verifying AI Agents",
+      "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "date": "2026-12-15T12:00:00.000Z",
+      "excerpt": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek ."
+    },
+    {
+      "source": "Help Net Security",
+      "sourceUrl": "https://www.helpnetsecurity.com/",
+      "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+      "link": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+      "date": "2026-12-15T11:41:15.000Z",
+      "excerpt": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop…"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "date": "2026-12-15T11:37:57.000Z",
+      "excerpt": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek ."
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
+      "link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
+      "date": "2026-12-15T11:15:00.000Z",
+      "excerpt": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "date": "2026-12-15T11:14:19.000Z",
+      "excerpt": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "date": "2026-12-15T11:00:00.000Z",
+      "excerpt": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "G7 Issues New Advice to Boost SME Cybersecurity",
+      "link": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/",
+      "date": "2026-12-15T10:30:00.000Z",
+      "excerpt": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs"
+    },
+    {
+      "source": "Infosecurity Magazine",
+      "sourceUrl": "https://www.infosecurity-magazine.com/",
+      "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
+      "link": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/",
+      "date": "2026-12-15T10:00:00.000Z",
+      "excerpt": "The world’s top crypto experts want access to AI models to study encryption weaknesses"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "date": "2026-12-15T09:54:27.000Z",
+      "excerpt": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "date": "2026-12-15T09:27:30.000Z",
+      "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "date": "2026-12-15T08:55:30.000Z",
+      "excerpt": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]"
+    },
+    {
+      "source": "Securelist",
+      "sourceUrl": "https://securelist.com/",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "date": "2026-12-15T08:48:06.000Z",
+      "excerpt": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "date": "2026-12-15T08:46:42.000Z",
+      "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into…"
+    },
+    {
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/",
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
       "link": "https://isc.sans.edu/diary/rss/33624",
       "date": "2026-12-15T02:00:03.000Z",
       "excerpt": ""
+    },
+    {
+      "source": "Sophos News",
+      "sourceUrl": "https://news.sophos.com/",
+      "title": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
+      "link": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
+      "date": "2026-12-15T00:00:00.000Z",
+      "excerpt": "Deployment of the backdoor enabled privileged access for internal reconnaissance and intelligence gathering"
     },
     {
       "source": "CyberScoop",
@@ -146,28 +570,12 @@
       "excerpt": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "date": "2026-12-14T21:56:54.000Z",
-      "excerpt": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]"
-    },
-    {
       "source": "Ars Technica Security",
       "sourceUrl": "https://arstechnica.com/security/",
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "date": "2026-12-14T21:38:06.000Z",
       "excerpt": "The NemesIIS fallout is still very much in play."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "date": "2026-12-14T20:59:49.000Z",
-      "excerpt": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]"
     },
     {
       "source": "Dark Reading",
@@ -184,14 +592,6 @@
       "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
       "date": "2026-12-14T20:00:00.000Z",
       "excerpt": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "date": "2026-12-14T19:32:22.000Z",
-      "excerpt": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]"
     },
     {
       "source": "CyberScoop",
@@ -218,38 +618,6 @@
       "excerpt": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "International law enforcement maneuver takes down Akira ransomware gang",
-      "link": "https://therecord.media/akira-ransomware-takedown",
-      "date": "2026-12-14T17:09:00.000Z",
-      "excerpt": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023."
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "date": "2026-12-14T17:01:55.000Z",
-      "excerpt": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "date": "2026-12-14T16:52:05.000Z",
-      "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "date": "2026-12-14T16:36:17.000Z",
-      "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.…"
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
@@ -264,14 +632,6 @@
       "link": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
       "date": "2026-12-14T15:43:00.000Z",
       "excerpt": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "date": "2026-12-14T15:37:39.000Z",
-      "excerpt": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some…"
     },
     {
       "source": "CyberScoop",
@@ -290,188 +650,12 @@
       "excerpt": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "date": "2026-12-14T15:01:11.000Z",
-      "excerpt": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.…"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
-      "date": "2026-12-14T14:51:36.000Z",
-      "excerpt": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December…"
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-      "link": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-      "date": "2026-12-14T14:45:00.000Z",
-      "excerpt": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate…"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-      "date": "2026-12-14T14:32:29.000Z",
-      "excerpt": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or air-gapped network,…"
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
-      "link": "https://therecord.media/iran-cyberattacks-france-eu",
-      "date": "2026-12-14T14:30:00.000Z",
-      "excerpt": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets."
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
-      "link": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
-      "date": "2026-12-14T14:30:00.000Z",
-      "excerpt": "Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "date": "2026-12-14T14:27:10.000Z",
-      "excerpt": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek ."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Social Security Administration cuts links to state systems",
-      "link": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-      "date": "2026-12-14T14:24:00.000Z",
-      "excerpt": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-      "date": "2026-12-14T14:20:20.000Z",
-      "excerpt": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek ."
-    },
-    {
       "source": "Graham Cluley",
       "sourceUrl": "https://grahamcluley.com/",
       "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
       "date": "2026-12-14T14:16:50.000Z",
       "excerpt": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for…"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
-      "date": "2026-12-14T14:12:50.000Z",
-      "excerpt": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. The…"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
-      "date": "2026-12-14T14:12:04.000Z",
-      "excerpt": "Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. What happened? In a sample data breach notification letter dated December 11 and filed with the California…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "date": "2026-12-14T14:04:56.000Z",
-      "excerpt": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]"
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "Monash IVF Patient Data Published Online Following Cyber-Attack",
-      "link": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
-      "date": "2026-12-14T13:45:00.000Z",
-      "excerpt": "The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-      "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "date": "2026-12-14T13:30:05.000Z",
-      "excerpt": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek ."
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "date": "2026-12-14T13:16:33.000Z",
-      "excerpt": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "date": "2026-12-14T13:16:08.000Z",
-      "excerpt": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "date": "2026-12-14T12:53:26.000Z",
-      "excerpt": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-      "date": "2026-12-14T12:53:15.000Z",
-      "excerpt": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek ."
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "EVE Online players warned their secret identities are no longer safe after data breach",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
-      "date": "2026-12-14T12:24:22.000Z",
-      "excerpt": "Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game…"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "MedCom Solutions Data Breach Affects 500,000 People",
-      "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-      "date": "2026-12-14T12:19:01.000Z",
-      "excerpt": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek ."
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
-      "date": "2026-12-14T12:18:45.000Z",
-      "excerpt": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found…"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-      "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-      "date": "2026-12-14T12:06:52.000Z",
-      "excerpt": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek ."
     },
     {
       "source": "Schneier on Security",
@@ -482,46 +666,6 @@
       "excerpt": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated…"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "date": "2026-12-14T11:46:23.000Z",
-      "excerpt": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "date": "2026-12-14T11:40:03.000Z",
-      "excerpt": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might…"
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "International Law Enforcement Dismantles Kazu Ransomware Operation",
-      "link": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
-      "date": "2026-12-14T11:35:00.000Z",
-      "excerpt": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group"
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-      "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-      "date": "2026-12-14T11:03:06.000Z",
-      "excerpt": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek ."
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-      "date": "2026-12-14T11:00:00.000Z",
-      "excerpt": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek ."
-    },
-    {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
       "title": "The FCC must secure the nervous system of the AI age",
@@ -530,60 +674,12 @@
       "excerpt": "Securing advanced chips means little if AI data centers rely on geopolitical competitors for the optical transceivers connecting them—and the FCC is right to consider restrictions. The post The FCC must secure the nervous system of the AI age appeared first on CyberScoop ."
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "date": "2026-12-14T10:59:08.000Z",
-      "excerpt": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…"
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "UK Holds Largest Ever Cyber-Attack Exercise",
-      "link": "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/",
-      "date": "2026-12-14T10:15:00.000Z",
-      "excerpt": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
-      "date": "2026-12-14T10:05:56.000Z",
-      "excerpt": "The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "date": "2026-12-14T10:03:00.000Z",
-      "excerpt": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.…"
-    },
-    {
       "source": "Securelist",
       "sourceUrl": "https://securelist.com/",
       "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
       "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
       "date": "2026-12-14T10:00:49.000Z",
       "excerpt": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources."
-    },
-    {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
-      "link": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
-      "date": "2026-12-14T08:57:00.000Z",
-      "excerpt": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX"
-    },
-    {
-      "source": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/",
-      "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
-      "link": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
-      "date": "2026-12-14T08:10:25.000Z",
-      "excerpt": "LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage…"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -600,6 +696,14 @@
       "link": "https://isc.sans.edu/diary/rss/33620",
       "date": "2026-12-14T02:00:02.000Z",
       "excerpt": ""
+    },
+    {
+      "source": "Sophos News",
+      "sourceUrl": "https://news.sophos.com/",
+      "title": "Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today",
+      "link": "https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today",
+      "date": "2026-12-14T00:00:00.000Z",
+      "excerpt": "Learn how Sophos Firewall is already helping you prepare for post-quantum cryptography, and the steps you can take today."
     },
     {
       "source": "SANS Internet Storm Center",
@@ -706,14 +810,6 @@
       "excerpt": "The nominees were approved in vote along partisan lines and with the prospect of multiple Senator holds threatening to block confirmation. The post National Cyber Director, CISA nominees pass Senate committee appeared first on CyberScoop ."
     },
     {
-      "source": "Infosecurity Magazine",
-      "sourceUrl": "https://www.infosecurity-magazine.com/",
-      "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
-      "link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
-      "date": "2026-12-11T13:15:00.000Z",
-      "excerpt": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle"
-    },
-    {
       "source": "Krebs on Security",
       "sourceUrl": "https://krebsonsecurity.com/",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -770,52 +866,12 @@
       "excerpt": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog."
     },
     {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "link": "https://isc.sans.edu/diary/rss/33606",
-      "date": "2026-12-11T02:00:03.000Z",
-      "excerpt": ""
-    },
-    {
       "source": "Sophos News",
       "sourceUrl": "https://news.sophos.com/",
       "title": "NemesIIS - Check your servers with Sophos AI Threat Hunter",
       "link": "https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter",
       "date": "2026-12-11T00:00:00.000Z",
       "excerpt": "You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don't need to wait for an analyst."
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance",
-      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance",
-      "date": "2026-12-11T00:00:00.000Z",
-      "excerpt": "Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "NemesIIS (CVE-2026-142748) – Sophos MDR Guidance",
-      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance",
-      "date": "2026-12-11T00:00:00.000Z",
-      "excerpt": "Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance",
-      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance",
-      "date": "2026-12-11T00:00:00.000Z",
-      "excerpt": "Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance",
-      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance",
-      "date": "2026-12-11T00:00:00.000Z",
-      "excerpt": "Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
     },
     {
       "source": "Sophos News",
@@ -828,10 +884,26 @@
     {
       "source": "Sophos News",
       "sourceUrl": "https://news.sophos.com/",
-      "title": "ARTEX: what Sophos MDR is seeing, and what we're doing about it",
-      "link": "https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance",
+      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance",
       "date": "2026-12-11T00:00:00.000Z",
-      "excerpt": "ARTEX highlights the emerging risks of agentic AI-powered cyberattacks. Learn how Sophos MDR hunts, detects, and responds to these threats, and five practical steps to strengthen your defences."
+      "excerpt": "Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+    },
+    {
+      "source": "Sophos News",
+      "sourceUrl": "https://news.sophos.com/",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance",
+      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance",
+      "date": "2026-12-11T00:00:00.000Z",
+      "excerpt": "Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
+    },
+    {
+      "source": "Sophos News",
+      "sourceUrl": "https://news.sophos.com/",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos MDR Guidance",
+      "link": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance",
+      "date": "2026-12-11T00:00:00.000Z",
+      "excerpt": "Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product."
     },
     {
       "source": "CyberScoop",
@@ -840,78 +912,6 @@
       "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
       "date": "2026-12-10T22:56:15.000Z",
       "excerpt": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges. The post Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks appeared first on…"
-    },
-    {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Microsoft issues an emergency IIS patch two days after Patch Tuesday",
-      "link": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
-      "date": "2026-12-10T22:50:49.000Z",
-      "excerpt": "The company is pushing an out-of-band update for a critical web server flaw just two days after its regular monthly patch release. The post Microsoft issues an emergency IIS patch two days after Patch Tuesday appeared first on CyberScoop ."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "date": "2026-12-10T21:43:49.000Z",
-      "excerpt": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond."
-    },
-    {
-      "source": "Ars Technica Security",
-      "sourceUrl": "https://arstechnica.com/security/",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "date": "2026-12-10T21:02:53.000Z",
-      "excerpt": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "date": "2026-12-10T20:38:29.000Z",
-      "excerpt": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns."
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "date": "2026-12-10T20:37:18.000Z",
-      "excerpt": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on…"
-    },
-    {
-      "source": "Daniel Miessler",
-      "sourceUrl": "https://danielmiessler.com/",
-      "title": "Jack Dorsey Wants All 6,000 Block Employees Reporting to Him",
-      "link": "https://danielmiessler.com/blog/company-as-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=website",
-      "date": "2026-12-10T18:30:00.000Z",
-      "excerpt": "A charcoal sketch of a crumbling stone pyramid where people hand a paper sheet upward, tearing it smaller at each step until the top figure holds a scrap, beside a round platform where a ring of people with whole pages each speak directly to a glowing purple crystal at the…"
-    },
-    {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-      "link": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
-      "date": "2026-12-10T14:00:31.000Z",
-      "excerpt": "Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods."
-    },
-    {
-      "source": "Schneier on Security",
-      "sourceUrl": "https://www.schneier.com/",
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "date": "2026-12-10T12:03:43.000Z",
-      "excerpt": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding."
-    },
-    {
-      "source": "Graham Cluley",
-      "sourceUrl": "https://grahamcluley.com/",
-      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
-      "link": "https://grahamcluley.com/smashing-security-podcast-496/",
-      "date": "2026-12-10T11:01:57.000Z",
-      "excerpt": "Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just got round to mentioning it. That's basically what a router…"
     }
   ]
 }
