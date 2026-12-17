@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:58:02.670Z",
+  "updated": "2026-12-17T01:28:12.110Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -113,6 +113,94 @@
     }
   ],
   "items": [
+    {
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com/",
+      "title": "The Future of OAuth Threats",
+      "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "date": "2026-12-16T23:00:45.000Z",
+      "excerpt": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 ."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "date": "2026-12-16T22:32:21.000Z",
+      "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "date": "2026-12-16T22:23:17.000Z",
+      "excerpt": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "date": "2026-12-16T21:37:40.000Z",
+      "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+      "link": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+      "date": "2026-12-16T21:09:31.000Z",
+      "excerpt": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "link": "https://therecord.media/warner-senate-intelligence-ai",
+      "date": "2026-12-16T21:00:00.000Z",
+      "excerpt": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "date": "2026-12-16T20:52:00.000Z",
+      "excerpt": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "date": "2026-12-16T20:46:03.000Z",
+      "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "date": "2026-12-16T20:43:00.000Z",
+      "excerpt": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "date": "2026-12-16T20:42:34.000Z",
+      "excerpt": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "date": "2026-12-16T20:38:20.000Z",
+      "excerpt": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
+    },
     {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
@@ -266,14 +354,6 @@
       "excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any…"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "date": "2026-12-16T15:00:10.000Z",
-      "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize…"
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
@@ -288,14 +368,6 @@
       "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
       "date": "2026-12-16T14:46:24.000Z",
       "excerpt": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-      "link": "https://therecord.media/czech-republic-cyberattack-babis",
-      "date": "2026-12-16T14:45:00.000Z",
-      "excerpt": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage."
     },
     {
       "source": "Help Net Security",
@@ -314,14 +386,6 @@
       "excerpt": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "date": "2026-12-16T13:30:00.000Z",
-      "excerpt": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
@@ -336,14 +400,6 @@
       "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
       "date": "2026-12-16T13:05:45.000Z",
       "excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek ."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "date": "2026-12-16T13:01:09.000Z",
-      "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
     },
     {
       "source": "SecurityWeek",
@@ -466,14 +522,6 @@
       "excerpt": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, email addresses,…"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-      "link": "https://therecord.media/nemesiis-autohunt",
-      "date": "2026-12-16T11:02:00.000Z",
-      "excerpt": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday."
-    },
-    {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
       "title": "An acquisition is an attack surface you paid for",
@@ -482,28 +530,12 @@
       "excerpt": "Every merger is a cybersecurity event. Why M&A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop ."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "date": "2026-12-16T10:54:04.000Z",
-      "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]"
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Nine in 10 Companies Report a Printer Compromise",
       "link": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
       "date": "2026-12-16T10:00:00.000Z",
       "excerpt": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "date": "2026-12-16T09:34:00.000Z",
-      "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]"
     },
     {
       "source": "SecurityWeek",
@@ -583,7 +615,7 @@
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
       "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
       "date": "2026-12-15T22:23:42.000Z",
-      "excerpt": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys."
+      "excerpt": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys."
     },
     {
       "source": "Dark Reading",
@@ -592,14 +624,6 @@
       "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
       "date": "2026-12-15T22:06:45.000Z",
       "excerpt": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "date": "2026-12-15T21:06:58.000Z",
-      "excerpt": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
     },
     {
       "source": "Microsoft Security Blog",
@@ -616,14 +640,6 @@
       "link": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
       "date": "2026-12-15T17:51:08.000Z",
       "excerpt": "The joint action included the unsealing of charges against a Chinese man and sanctions against six companies and two individuals. The post Justice, Treasury strike out at Southeast Asia scam compound abetters appeared first on CyberScoop ."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "date": "2026-12-15T17:46:26.000Z",
-      "excerpt": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
     },
     {
       "source": "Troy Hunt",
@@ -762,14 +778,6 @@
       "excerpt": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page ."
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
-      "link": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
-      "date": "2026-12-14T15:35:45.000Z",
-      "excerpt": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down. The post Akira ransomware gang’s infrastructure seized in 12-country crackdown appeared first on CyberScoop ."
-    },
-    {
       "source": "Graham Cluley",
       "sourceUrl": "https://grahamcluley.com/",
       "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
@@ -904,14 +912,6 @@
       "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
       "date": "2026-12-11T10:00:07.000Z",
       "excerpt": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works."
-    },
-    {
-      "source": "Graham Cluley",
-      "sourceUrl": "https://grahamcluley.com/",
-      "title": "Emperador ransomware: What you need to know",
-      "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
-      "date": "2026-12-11T07:22:31.000Z",
-      "excerpt": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog."
     }
   ]
 }
