@@ -5,8 +5,40 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 20:39:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:49:16 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Russian man gets 100 months in prison for role in oil and gas hacking conspiracy</title>
+      <link>https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/</link>
+      <guid isPermaLink="false">https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:20:14 GMT</pubDate>
+      <source url="https://cyberscoop.com/">CyberScoop</source>
+      <description>A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book… (via CyberScoop)</description>
+    </item>
+    <item>
+      <title>Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</link>
+      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</guid>
+      <pubDate>Thu, 17 Dec 2026 22:35:32 GMT</pubDate>
+      <source url="https://www.darkreading.com/">Dark Reading</source>
+      <description>The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions. (via Dark Reading)</description>
+    </item>
+    <item>
+      <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
+      <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
+      <guid isPermaLink="false">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
+      <pubDate>Thu, 17 Dec 2026 21:30:07 GMT</pubDate>
+      <source url="https://www.darkreading.com/">Dark Reading</source>
+      <description>In this video, Dark Reading editors discuss some of the news they didn&#39;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety. (via Dark Reading)</description>
+    </item>
+    <item>
+      <title>How Project Hyenas found a missing reference in ksmbd</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/</link>
+      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:07:16 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
+      <description>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel&#39;s SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog . (via Microsoft Security Blog)</description>
+    </item>
     <item>
       <title>Booking.com warns of third-party breach exposing ID verification data</title>
       <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
@@ -14,6 +46,14 @@
       <pubDate>Thu, 17 Dec 2026 20:19:23 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
       <description>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</guid>
+      <pubDate>Thu, 17 Dec 2026 19:48:21 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project&#39;s security team, went further and ran code on the server.… (via The Hacker News)</description>
     </item>
     <item>
       <title>Iranian espionage campaign targeting academics, former officials tracks alongside war</title>
@@ -320,14 +360,6 @@
       <description>[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program] (via SANS Internet Storm Center)</description>
     </item>
     <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&#39;s Child Privacy Violations</title>
-      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:39 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of… (via The Hacker News)</description>
-    </item>
-    <item>
       <title>N0n Group Makes Up Quarter of Ransomware Attacks in November</title>
       <link>https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</link>
       <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</guid>
@@ -528,14 +560,6 @@
       <description>In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of… (via Schneier on Security)</description>
     </item>
     <item>
-      <title>An acquisition is an attack surface you paid for</title>
-      <link>https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/</link>
-      <guid isPermaLink="false">https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/</guid>
-      <pubDate>Wed, 16 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://cyberscoop.com/">CyberScoop</source>
-      <description>Every merger is a cybersecurity event. Why M&amp;A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop . (via CyberScoop)</description>
-    </item>
-    <item>
       <title>Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution</title>
       <link>https://securelist.com/python-pickle-exploitation/122317/</link>
       <guid isPermaLink="false">https://securelist.com/python-pickle-exploitation/122317/</guid>
@@ -582,22 +606,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <source url="https://news.sophos.com/">Sophos News</source>
       <description>With experienced incident responders in short supply, the time to line up MDR, an IR retainer, and a response plan is before an attack, not during one. (via Sophos News)</description>
-    </item>
-    <item>
-      <title>Kryptos Logic&#39;s Ties to Intellexa Reveals Scope of Spyware Ecosystem</title>
-      <link>https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem</link>
-      <guid isPermaLink="false">https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem</guid>
-      <pubDate>Tue, 15 Dec 2026 22:27:20 GMT</pubDate>
-      <source url="https://www.darkreading.com/">Dark Reading</source>
-      <description>The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research. (via Dark Reading)</description>
-    </item>
-    <item>
-      <title>IBM Resets PQC Timeline, Moves Trust Roots Up</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</link>
-      <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</guid>
-      <pubDate>Tue, 15 Dec 2026 22:23:42 GMT</pubDate>
-      <source url="https://www.darkreading.com/">Dark Reading</source>
-      <description>Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys. (via Dark Reading)</description>
     </item>
     <item>
       <title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
@@ -798,14 +806,6 @@
       <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
       <description>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and… (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</title>
-      <link>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</link>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</guid>
-      <pubDate>Fri, 11 Dec 2026 13:07:34 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/">Krebs on Security</source>
-      <description>Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus --… (via Krebs on Security)</description>
     </item>
   </channel>
 </rss>

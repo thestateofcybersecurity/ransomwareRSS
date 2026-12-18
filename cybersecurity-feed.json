@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:39:17.841Z",
+  "updated": "2026-12-18T00:49:16.206Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -114,12 +114,52 @@
   ],
   "items": [
     {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+      "link": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+      "date": "2026-12-17T23:20:14.000Z",
+      "excerpt": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book…"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "date": "2026-12-17T22:35:32.000Z",
+      "excerpt": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "date": "2026-12-17T21:30:07.000Z",
+      "excerpt": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety."
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "date": "2026-12-17T21:07:16.000Z",
+      "excerpt": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog ."
+    },
+    {
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "date": "2026-12-17T20:19:23.000Z",
       "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "2026-12-17T19:48:21.000Z",
+      "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…"
     },
     {
       "source": "CyberScoop",
@@ -426,14 +466,6 @@
       "excerpt": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "date": "2026-12-17T11:30:39.000Z",
-      "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of…"
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
@@ -634,14 +666,6 @@
       "excerpt": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of…"
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "An acquisition is an attack surface you paid for",
-      "link": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
-      "date": "2026-12-16T11:00:00.000Z",
-      "excerpt": "Every merger is a cybersecurity event. Why M&A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop ."
-    },
-    {
       "source": "Securelist",
       "sourceUrl": "https://securelist.com/",
       "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
@@ -688,22 +712,6 @@
       "link": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity",
       "date": "2026-12-16T00:00:00.000Z",
       "excerpt": "With experienced incident responders in short supply, the time to line up MDR, an IR retainer, and a response plan is before an attack, not during one."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "date": "2026-12-15T22:27:20.000Z",
-      "excerpt": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "date": "2026-12-15T22:23:42.000Z",
-      "excerpt": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys."
     },
     {
       "source": "Microsoft Security Blog",
@@ -904,14 +912,6 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
       "date": "2026-12-11T17:00:00.000Z",
       "excerpt": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and…"
-    },
-    {
-      "source": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com/",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "date": "2026-12-11T13:07:34.000Z",
-      "excerpt": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus --…"
     }
   ]
 }
