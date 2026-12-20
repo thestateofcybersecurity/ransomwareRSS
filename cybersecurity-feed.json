@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:35:13.277Z",
+  "updated": "2026-12-20T18:39:22.867Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -113,6 +113,30 @@
     }
   ],
   "items": [
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "date": "2026-12-20T16:43:00.000Z",
+      "excerpt": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "date": "2026-12-20T16:22:00.000Z",
+      "excerpt": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "date": "2026-12-20T15:26:44.000Z",
+      "excerpt": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
+    },
     {
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
@@ -232,6 +256,14 @@
       "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "date": "2026-12-18T20:12:09.000Z",
       "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "date": "2026-12-18T20:11:56.000Z",
+      "excerpt": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
     },
     {
       "source": "BleepingComputer",
@@ -370,14 +402,6 @@
       "excerpt": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "date": "2026-12-18T14:20:00.000Z",
-      "excerpt": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July."
-    },
-    {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
@@ -458,28 +482,12 @@
       "excerpt": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside…"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "date": "2026-12-18T11:26:00.000Z",
-      "excerpt": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers."
-    },
-    {
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
       "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
       "date": "2026-12-18T11:25:19.000Z",
       "excerpt": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "date": "2026-12-18T11:24:48.000Z",
-      "excerpt": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]"
     },
     {
       "source": "Help Net Security",
@@ -712,14 +720,6 @@
       "link": "https://grahamcluley.com/smashing-security-podcast-497/",
       "date": "2026-12-17T07:27:23.000Z",
       "excerpt": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping…"
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "date": "2026-12-17T06:00:00.000Z",
-      "excerpt": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
     },
     {
       "source": "SANS Internet Storm Center",
