@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:59:43.690Z",
+  "updated": "2026-12-22T22:13:07.486Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -114,6 +114,86 @@
   ],
   "items": [
     {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "date": "2026-12-22T21:25:12.000Z",
+      "excerpt": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "date": "2026-12-22T19:22:06.000Z",
+      "excerpt": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "date": "2026-12-22T18:51:00.000Z",
+      "excerpt": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "date": "2026-12-22T18:50:58.000Z",
+      "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "date": "2026-12-22T18:14:00.000Z",
+      "excerpt": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players."
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+      "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+      "date": "2026-12-22T17:49:30.000Z",
+      "excerpt": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "date": "2026-12-22T17:42:41.000Z",
+      "excerpt": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "link": "https://therecord.media/uk-labor-party-data-breach",
+      "date": "2026-12-22T17:39:00.000Z",
+      "excerpt": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "date": "2026-12-22T17:31:20.000Z",
+      "excerpt": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+      "date": "2026-12-22T17:06:17.000Z",
+      "excerpt": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop ."
+    },
+    {
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
@@ -202,14 +282,6 @@
       "excerpt": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-      "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-      "date": "2026-12-22T14:15:00.000Z",
-      "excerpt": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
@@ -274,14 +346,6 @@
       "excerpt": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "AI agents used in hacking campaign targeting US, European defense industries",
-      "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-      "date": "2026-12-22T12:19:00.000Z",
-      "excerpt": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without…"
-    },
-    {
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
@@ -312,14 +376,6 @@
       "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
       "date": "2026-12-22T12:00:00.000Z",
       "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…"
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-      "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "date": "2026-12-22T11:55:00.000Z",
-      "excerpt": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach."
     },
     {
       "source": "SecurityWeek",
@@ -450,22 +506,6 @@
       "excerpt": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…"
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "date": "2026-12-22T02:28:11.000Z",
-      "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "date": "2026-12-22T02:26:28.000Z",
-      "excerpt": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…"
-    },
-    {
       "source": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/",
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
@@ -500,10 +540,10 @@
     {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "date": "2026-12-21T23:18:38.000Z",
-      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced."
+      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace."
     },
     {
       "source": "Krebs on Security",
@@ -512,14 +552,6 @@
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "date": "2026-12-21T23:05:56.000Z",
       "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "date": "2026-12-21T23:00:16.000Z",
-      "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
     },
     {
       "source": "Unit 42",
@@ -544,14 +576,6 @@
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "date": "2026-12-21T21:48:37.000Z",
       "excerpt": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "date": "2026-12-21T21:02:55.000Z",
-      "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
     },
     {
       "source": "CyberScoop",
@@ -674,14 +698,6 @@
       "excerpt": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience."
     },
     {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "date": "2026-12-21T11:05:15.000Z",
-      "excerpt": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
@@ -722,14 +738,6 @@
       "excerpt": "Independent evaluation recognizes Sophos for its detection and response capabilities, global security operations, and service delivery."
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Senate GOP signals Davies’ nomination for national cyber director is dead",
-      "link": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
-      "date": "2026-12-20T20:52:37.000Z",
-      "excerpt": "The Senate withdrew cloture, ending her chances for confirmation this year, as incoming majority Democrats signal their opposition. The post Senate GOP signals Davies’ nomination for national cyber director is dead appeared first on CyberScoop ."
-    },
-    {
       "source": "Schneier on Security",
       "sourceUrl": "https://www.schneier.com/",
       "title": "Friday Squid Blogging: Two Hours of Squid",
@@ -760,14 +768,6 @@
       "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
       "date": "2026-12-18T17:23:52.000Z",
       "excerpt": "A raft of reports document that more than 100 sites have been infected in recent weeks."
-    },
-    {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
-      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-      "date": "2026-12-18T17:00:00.000Z",
-      "excerpt": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch. The post Microsoft joins tech industry push for faster post-quantum encryption adoption appeared first on…"
     },
     {
       "source": "Microsoft Security Blog",
