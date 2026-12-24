@@ -5,7 +5,7 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 23:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:30:07 GMT</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>2026 Wrapped: Unit 42 Insights Edition</title>
@@ -14,6 +14,14 @@
       <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/">Unit 42</source>
       <description>Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 . (via Unit 42)</description>
+    </item>
+    <item>
+      <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</guid>
+      <pubDate>Wed, 23 Dec 2026 22:22:29 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
+      <description>AI-powered attacks are getting cheaper, but they&#39;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared… (via Microsoft Security Blog)</description>
     </item>
     <item>
       <title>MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
@@ -390,6 +398,14 @@
       <pubDate>Wed, 23 Dec 2026 05:30:12 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
       <description>More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</guid>
+      <pubDate>Wed, 23 Dec 2026 03:35:12 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
+      <description>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox… (via Microsoft Security Blog)</description>
     </item>
     <item>
       <title>Defending against a critical JSON.parse vulnerability in Node.js</title>
@@ -790,22 +806,6 @@
       <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
       <source url="https://projectzero.google/">Google Project Zero</source>
       <description>The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes… (via Google Project Zero)</description>
-    </item>
-    <item>
-      <title>ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)</title>
-      <link>https://isc.sans.edu/diary/rss/33640</link>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33640</guid>
-      <pubDate>Fri, 18 Dec 2026 03:05:10 GMT</pubDate>
-      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
-      <description>via SANS Internet Storm Center</description>
-    </item>
-    <item>
-      <title>Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</title>
-      <link>https://isc.sans.edu/diary/rss/33636</link>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33636</guid>
-      <pubDate>Fri, 18 Dec 2026 01:04:20 GMT</pubDate>
-      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
-      <description>If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your… (via SANS Internet Storm Center)</description>
     </item>
   </channel>
 </rss>

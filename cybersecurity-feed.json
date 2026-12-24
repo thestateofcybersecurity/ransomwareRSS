@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:17:35.152Z",
+  "updated": "2026-12-24T03:30:07.840Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -120,6 +120,14 @@
       "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
       "date": "2026-12-23T23:00:36.000Z",
       "excerpt": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 ."
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "date": "2026-12-23T22:22:29.000Z",
+      "excerpt": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared…"
     },
     {
       "source": "The Record",
@@ -496,6 +504,14 @@
       "link": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
       "date": "2026-12-23T05:30:12.000Z",
       "excerpt": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The…"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "date": "2026-12-23T03:35:12.000Z",
+      "excerpt": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox…"
     },
     {
       "source": "Microsoft Security Blog",
@@ -896,22 +912,6 @@
       "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "date": "2026-12-18T08:00:00.000Z",
       "excerpt": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes…"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "link": "https://isc.sans.edu/diary/rss/33640",
-      "date": "2026-12-18T03:05:10.000Z",
-      "excerpt": ""
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "link": "https://isc.sans.edu/diary/rss/33636",
-      "date": "2026-12-18T01:04:20.000Z",
-      "excerpt": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your…"
     }
   ]
 }
