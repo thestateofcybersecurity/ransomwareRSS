@@ -5,8 +5,40 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 14:56:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:41:57 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
+      <pubDate>Fri, 25 Dec 2026 18:28:52 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&#39;s network as attack infrastructure to target WordPress websites. &quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
+      <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Attackers exploited a bug in Coinbase&#39;s deposit processing today to steal the cryptocurrency exchange&#39;s own money, the company said. It called the loss &quot;a small amount&quot; of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
+      <pubDate>Fri, 25 Dec 2026 15:53:47 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool&#39;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:21:32 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>Google security researchers discovered a backdoor planted a year ago in Debian&#39;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...] (via BleepingComputer)</description>
+    </item>
     <item>
       <title>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</title>
       <link>https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/</link>
@@ -80,14 +112,6 @@
       <description>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after… (via CyberScoop)</description>
     </item>
     <item>
-      <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
-      <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:02:30 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said… (via The Hacker News)</description>
-    </item>
-    <item>
       <title>Pentagon turns to private sector to bolster offensive cyber capabilities</title>
       <link>https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking</link>
       <guid isPermaLink="false">https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking</guid>
@@ -102,22 +126,6 @@
       <pubDate>Thu, 24 Dec 2026 14:30:00 GMT</pubDate>
       <source url="https://www.darkreading.com/">Dark Reading</source>
       <description>Security culture works best when the dull, essential routines become the easiest thing for people to do. (via Dark Reading)</description>
-    </item>
-    <item>
-      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-      <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:09:37 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&#39;s part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-      <link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:06:20 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom&#39;s confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get… (via The Hacker News)</description>
     </item>
     <item>
       <title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
@@ -358,14 +366,6 @@
       <pubDate>Wed, 23 Dec 2026 18:49:38 GMT</pubDate>
       <source url="https://www.darkreading.com/">Dark Reading</source>
       <description>Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations. (via Dark Reading)</description>
-    </item>
-    <item>
-      <title>W3C resets all account passwords after hackers breach its systems</title>
-      <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
-      <pubDate>Wed, 23 Dec 2026 18:33:14 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...] (via BleepingComputer)</description>
     </item>
     <item>
       <title>House leaders press financial industry on quantum-era encryption</title>
@@ -766,46 +766,6 @@
       <pubDate>Fri, 18 Dec 2026 20:48:59 GMT</pubDate>
       <source url="https://arstechnica.com/security/">Ars Technica Security</source>
       <description>The shutdown comes amid active exploitation of a critical Windows flaw. (via Ars Technica Security)</description>
-    </item>
-    <item>
-      <title>Hostelworld admits breach after guests are hit by WhatsApp booking scam</title>
-      <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam</link>
-      <guid isPermaLink="false">https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam</guid>
-      <pubDate>Fri, 18 Dec 2026 18:30:02 GMT</pubDate>
-      <source url="https://grahamcluley.com/">Graham Cluley</source>
-      <description>Hostelworld has confirmed that hackers accessed guests&#39; names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages that ask travellers to pay for their bookings again. Read more in my article on the Hot for Security blog. (via Graham Cluley)</description>
-    </item>
-    <item>
-      <title>A new era of meaner, stealthier payment card skimming attacks is dawning</title>
-      <link>https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/</link>
-      <guid isPermaLink="false">https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:23:52 GMT</pubDate>
-      <source url="https://arstechnica.com/security/">Ars Technica Security</source>
-      <description>A raft of reports document that more than 100 sites have been infected in recent weeks. (via Ars Technica Security)</description>
-    </item>
-    <item>
-      <title>Accelerating the transition to stronger cryptography</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
-      <description>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog . (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>MDASH helps teams strengthen cryptography in source code</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
-      <description>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security… (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</title>
-      <link>https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</link>
-      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:21 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/">Unit 42</source>
-      <description>Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 . (via Unit 42)</description>
     </item>
   </channel>
 </rss>
