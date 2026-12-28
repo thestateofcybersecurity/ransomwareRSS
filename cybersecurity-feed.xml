@@ -5,8 +5,136 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 02:58:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:57:11 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>What happens after infection? A look at common C2 communication methods</title>
+      <link>https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</link>
+      <guid isPermaLink="false">https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:16 GMT</pubDate>
+      <source url="https://securelist.com/">Securelist</source>
+      <description>Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA. (via Securelist)</description>
+    </item>
+    <item>
+      <title>UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</title>
+      <link>https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:57:23 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Blackboard Breach Triggers Global Learning Platform Outage</title>
+      <link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:04:53 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</title>
+      <link>https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/</guid>
+      <pubDate>Mon, 28 Dec 2026 07:50:08 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</title>
+      <link>https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:09 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>Free open-source scanner finds AWS roles that can make themselves admin</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Companies give AI agents human-level access, often without a key security control</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:46 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
+      <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:46:55 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory,… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</title>
+      <link>https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/</link>
+      <guid isPermaLink="false">https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:41:08 GMT</pubDate>
+      <source url="https://www.securityweek.com/">SecurityWeek</source>
+      <description>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek . (via SecurityWeek)</description>
+    </item>
+    <item>
+      <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:30:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>The old data you delete today could be what AI needs tomorrow</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/</link>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
+      <description>Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others… (via Help Net Security)</description>
+    </item>
+    <item>
+      <title>Intruder Breached Mistral AI&#39;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
+      <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</guid>
+      <pubDate>Mon, 28 Dec 2026 04:16:20 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
+      <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
+      <pubDate>Mon, 28 Dec 2026 03:49:24 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</guid>
+      <pubDate>Mon, 28 Dec 2026 03:04:29 GMT</pubDate>
+      <source url="https://thehackernews.com/">The Hacker News</source>
+      <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor&#39;s strict modeline setting, which limits what a file is allowed to change,… (via The Hacker News)</description>
+    </item>
+    <item>
+      <title>Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling</title>
+      <link>https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</link>
+      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://news.sophos.com/">Sophos News</source>
+      <description>Attackers are using cloned voices and fake video calls to authorize multimillion-dollar transfers and get valid logins without exploiting anything. Ben Jacob, Technical Lead on the Sophos Red Team, describes how he built VoiceSwap, a real-time voice cloning platform with low… (via Sophos News)</description>
+    </item>
     <item>
       <title>Vodafone data breach exposes banking details of some UK customers</title>
       <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
@@ -112,30 +240,6 @@
       <description>Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast. (via Schneier on Security)</description>
     </item>
     <item>
-      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
-      <pubDate>Fri, 25 Dec 2026 18:28:52 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&#39;s network as attack infrastructure to target WordPress websites. &quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Attackers exploited a bug in Coinbase&#39;s deposit processing today to steal the cryptocurrency exchange&#39;s own money, the company said. It called the loss &quot;a small amount&quot; of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
-      <pubDate>Fri, 25 Dec 2026 15:53:47 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool&#39;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10… (via The Hacker News)</description>
-    </item>
-    <item>
       <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
       <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
       <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</guid>
@@ -158,22 +262,6 @@
       <pubDate>Fri, 25 Dec 2026 10:15:10 GMT</pubDate>
       <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
       <description>Wireshark has a new, nifty feature: distribution statistics. (via SANS Internet Storm Center)</description>
-    </item>
-    <item>
-      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
-      <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:01:01 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. &quot;It keeps the command set and response formats of… (via The Hacker News)</description>
-    </item>
-    <item>
-      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:15:38 GMT</pubDate>
-      <source url="https://thehackernews.com/">The Hacker News</source>
-      <description>An nginx server that rejected a client&#39;s certificate accepted the same client&#39;s next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three… (via The Hacker News)</description>
     </item>
     <item>
       <title>Singapore healthcare data breach impacts 1.1 million people</title>
@@ -240,14 +328,6 @@
       <description>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek . (via SecurityWeek)</description>
     </item>
     <item>
-      <title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
-      <link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:19:04 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
       <title>Anthropic’s 222 Cryptography Research Results</title>
       <link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
       <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</guid>
@@ -288,14 +368,6 @@
       <description>A fake Adobe page checked its own code before sending people to a bogus Microsoft login (via Infosecurity Magazine)</description>
     </item>
     <item>
-      <title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
-      <link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</guid>
-      <pubDate>Thu, 24 Dec 2026 08:59:53 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
       <title>Fake Muse apps kicked out of App Store over Facebook hijacking scheme</title>
       <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking</link>
       <guid isPermaLink="false">https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking</guid>
@@ -310,14 +382,6 @@
       <pubDate>Thu, 24 Dec 2026 08:00:08 GMT</pubDate>
       <source url="https://securelist.com/">Securelist</source>
       <description>Here&#39;s how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into. (via Securelist)</description>
-    </item>
-    <item>
-      <title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
-      <link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</guid>
-      <pubDate>Thu, 24 Dec 2026 06:29:15 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek . (via SecurityWeek)</description>
     </item>
     <item>
       <title>Cybercriminals find new ways to weaponize AI in Android malware</title>
@@ -456,14 +520,6 @@
       <description>Agencies must fix the critical flaw by December 25 and check whether attackers got in first (via Infosecurity Magazine)</description>
     </item>
     <item>
-      <title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
-      <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:49:52 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek . (via SecurityWeek)</description>
-    </item>
-    <item>
       <title>The job interview that led to Binance’s $6.3 billion crypto heist</title>
       <link>https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist</link>
       <guid isPermaLink="false">https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist</guid>
@@ -478,14 +534,6 @@
       <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
       <source url="https://www.schneier.com/">Schneier on Security</source>
       <description>This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of… (via Schneier on Security)</description>
-    </item>
-    <item>
-      <title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
-      <link>https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</link>
-      <guid isPermaLink="false">https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:58 GMT</pubDate>
-      <source url="https://www.securityweek.com/">SecurityWeek</source>
-      <description>Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek . (via SecurityWeek)</description>
     </item>
     <item>
       <title>The signed checkpoint that told two different stories: the Verus-Ethereum incident</title>
@@ -512,14 +560,6 @@
       <description>Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was… (via Help Net Security)</description>
     </item>
     <item>
-      <title>AI-driven attack forces Ivanti to shut down its cloud ITSM platform</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/</guid>
-      <pubDate>Wed, 23 Dec 2026 09:18:19 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it… (via Help Net Security)</description>
-    </item>
-    <item>
       <title>Duke University and CMU Restrict Online Access After AI Attacks</title>
       <link>https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/</link>
       <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/</guid>
@@ -528,36 +568,12 @@
       <description>Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks (via Infosecurity Magazine)</description>
     </item>
     <item>
-      <title>Google DeepMind adds security checks between AI agents and their actions</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/</guid>
-      <pubDate>Wed, 23 Dec 2026 09:06:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and… (via Help Net Security)</description>
-    </item>
-    <item>
       <title>Wireshark&#39;s Process Metadata Capture, (Wed, Dec 23rd)</title>
       <link>https://isc.sans.edu/diary/rss/33650</link>
       <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33650</guid>
       <pubDate>Wed, 23 Dec 2026 08:24:03 GMT</pubDate>
       <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
       <description>Wireshark has a new feature: process metadata capture. (via SANS Internet Storm Center)</description>
-    </item>
-    <item>
-      <title>Defending against agentic attacks without replacing your security stack</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/</guid>
-      <pubDate>Wed, 23 Dec 2026 08:08:56 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their… (via Help Net Security)</description>
-    </item>
-    <item>
-      <title>Someone pasted confidential data into a chatbot? Here’s what to ask first</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</link>
-      <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</guid>
-      <pubDate>Wed, 23 Dec 2026 07:00:10 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/">Help Net Security</source>
-      <description>In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share… (via Help Net Security)</description>
     </item>
     <item>
       <title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
@@ -758,22 +774,6 @@
       <pubDate>Mon, 21 Dec 2026 12:02:10 GMT</pubDate>
       <source url="https://www.schneier.com/">Schneier on Security</source>
       <description>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps,… (via Schneier on Security)</description>
-    </item>
-    <item>
-      <title>A structured approach to SIEM operations: from onboarding log sources to detecting incidents</title>
-      <link>https://securelist.com/structured-approach-to-siem-operations/122372/</link>
-      <guid isPermaLink="false">https://securelist.com/structured-approach-to-siem-operations/122372/</guid>
-      <pubDate>Mon, 21 Dec 2026 10:00:34 GMT</pubDate>
-      <source url="https://securelist.com/">Securelist</source>
-      <description>Kaspersky&#39;s hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you&#39;ll find an operations checklist. (via Securelist)</description>
-    </item>
-    <item>
-      <title>My Predictions for 2027</title>
-      <link>https://danielmiessler.com/blog/predictions-2027?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</link>
-      <guid isPermaLink="false">https://danielmiessler.com/blog/predictions-2027?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</guid>
-      <pubDate>Mon, 21 Dec 2026 07:30:00 GMT</pubDate>
-      <source url="https://danielmiessler.com/">Daniel Miessler</source>
-      <description>2027 predictions card: fifteen calls across cybersecurity, ASI and open models, work, AI in life, media and games/images/predictions-2027.webp?v=e4f26c2c/images/predictions-2027.webp?v=e4f26c2c Here&#39;s my current snapshot of what I think might happen/predictions/ in 2027.… (via Daniel Miessler)</description>
     </item>
   </channel>
 </rss>
