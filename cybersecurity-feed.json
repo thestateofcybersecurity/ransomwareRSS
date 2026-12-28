@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:57:11.525Z",
+  "updated": "2026-12-28T22:46:52.263Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -58,8 +58,8 @@
     },
     {
       "name": "Securelist",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0
     },
     {
       "name": "The DFIR Report",
@@ -114,12 +114,196 @@
   ],
   "items": [
     {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "What happens after infection? A look at common C2 communication methods",
-      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
-      "date": "2026-12-28T11:00:16.000Z",
-      "excerpt": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA."
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "date": "2026-12-28T21:37:41.000Z",
+      "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "date": "2026-12-28T19:59:35.000Z",
+      "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "University of Arizona delays classes after cyberattack",
+      "link": "https://therecord.media/arizona-cyberattack-university-ai",
+      "date": "2026-12-28T19:15:00.000Z",
+      "excerpt": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "date": "2026-12-28T18:59:00.000Z",
+      "excerpt": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "date": "2026-12-28T17:15:00.000Z",
+      "excerpt": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "date": "2026-12-28T17:00:39.000Z",
+      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached…"
+    },
+    {
+      "source": "CyberScoop",
+      "sourceUrl": "https://cyberscoop.com/",
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "date": "2026-12-28T16:59:13.000Z",
+      "excerpt": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop ."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "date": "2026-12-28T16:45:00.000Z",
+      "excerpt": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency."
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "date": "2026-12-28T16:27:40.000Z",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "date": "2026-12-28T16:09:24.000Z",
+      "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "date": "2026-12-28T16:04:50.000Z",
+      "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "date": "2026-12-28T15:47:05.000Z",
+      "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "date": "2026-12-28T15:45:22.000Z",
+      "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "date": "2026-12-28T15:23:54.000Z",
+      "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
+    },
+    {
+      "source": "Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com/",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "date": "2026-12-28T15:00:14.000Z",
+      "excerpt": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 ."
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "date": "2026-12-28T14:45:00.000Z",
+      "excerpt": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "date": "2026-12-28T14:39:18.000Z",
+      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]"
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "A Tour of Hacktivism in the United States",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "date": "2026-12-28T14:30:00.000Z",
+      "excerpt": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
+    },
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "date": "2026-12-28T14:00:00.000Z",
+      "excerpt": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "date": "2026-12-28T13:28:56.000Z",
+      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]"
+    },
+    {
+      "source": "Ars Technica Security",
+      "sourceUrl": "https://arstechnica.com/security/",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "date": "2026-12-28T13:00:38.000Z",
+      "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "date": "2026-12-28T12:23:41.000Z",
+      "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]"
+    },
+    {
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "date": "2026-12-28T12:15:22.000Z",
+      "excerpt": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek ."
+    },
+    {
+      "source": "Schneier on Security",
+      "sourceUrl": "https://www.schneier.com/",
+      "title": "Backdoor in Debian Linux",
+      "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "date": "2026-12-28T12:03:41.000Z",
+      "excerpt": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific…"
     },
     {
       "source": "SecurityWeek",
@@ -218,22 +402,6 @@
       "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw…"
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "date": "2026-12-28T03:49:24.000Z",
-      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "date": "2026-12-28T03:04:29.000Z",
-      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change,…"
-    },
-    {
       "source": "Sophos News",
       "sourceUrl": "https://news.sophos.com/",
       "title": "Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling",
@@ -248,14 +416,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
       "date": "2026-12-27T16:40:59.000Z",
       "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "date": "2026-12-27T15:37:46.000Z",
-      "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
@@ -282,46 +442,6 @@
       "excerpt": "A charcoal sketch of a round stone courtyard split into four walled quarters, a purple lantern-headed machine tending one thing in each beside a tall measuring post, and one human in a brown coat at the center holding an approval stamp over a…"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "date": "2026-12-26T16:49:38.000Z",
-      "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "date": "2026-12-26T15:32:34.000Z",
-      "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "date": "2026-12-26T14:31:40.000Z",
-      "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "date": "2026-12-26T08:47:44.000Z",
-      "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "date": "2026-12-26T06:46:11.000Z",
-      "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout…"
-    },
-    {
       "source": "Daniel Miessler",
       "sourceUrl": "https://danielmiessler.com/",
       "title": "Two Kinds of Taste",
@@ -330,28 +450,12 @@
       "excerpt": "Charcoal sketch of a giant tree whose leaves are trimmed into perfect shapes by purple robot arms, while below, among roots filled with scenes from one life, a person kneels holding a new seedling/images/two-kinds-of-taste.webp/images/two-kinds-of-taste.webp A quick thought on…"
     },
     {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "date": "2026-12-25T22:10:54.000Z",
-      "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July…"
-    },
-    {
       "source": "Schneier on Security",
       "sourceUrl": "https://www.schneier.com/",
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
       "date": "2026-12-25T22:01:41.000Z",
       "excerpt": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "date": "2026-12-25T15:21:32.000Z",
-      "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
     },
     {
       "source": "SecurityWeek",
@@ -370,14 +474,6 @@
       "excerpt": "Wireshark has a new, nifty feature: distribution statistics."
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "date": "2026-12-24T20:35:45.000Z",
-      "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
-    },
-    {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
       "title": "Exposed servers reveal how AI agents are going after the US government",
@@ -386,28 +482,12 @@
       "excerpt": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after…"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "date": "2026-12-24T15:00:00.000Z",
-      "excerpt": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
-    },
-    {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "date": "2026-12-24T14:30:00.000Z",
       "excerpt": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "date": "2026-12-24T14:00:43.000Z",
-      "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
     },
     {
       "source": "Dark Reading",
@@ -424,14 +504,6 @@
       "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "date": "2026-12-24T12:34:14.000Z",
       "excerpt": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek ."
-    },
-    {
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "date": "2026-12-24T12:25:47.000Z",
-      "excerpt": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
     },
     {
       "source": "Schneier on Security",
@@ -458,14 +530,6 @@
       "excerpt": "Over 5000 suspects identified in crackdown on cyber-enabled financial crime, known as HAECHI VII"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "date": "2026-12-24T09:30:00.000Z",
-      "excerpt": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
@@ -480,14 +544,6 @@
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
       "date": "2026-12-24T08:58:37.000Z",
       "excerpt": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog."
-    },
-    {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "date": "2026-12-24T08:00:08.000Z",
-      "excerpt": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into."
     },
     {
       "source": "Help Net Security",
@@ -538,28 +594,12 @@
       "excerpt": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared…"
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "date": "2026-12-23T21:25:00.000Z",
-      "excerpt": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
-    },
-    {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "date": "2026-12-23T20:00:16.000Z",
       "excerpt": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "date": "2026-12-23T20:00:00.000Z",
-      "excerpt": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
     },
     {
       "source": "Graham Cluley",
@@ -602,14 +642,6 @@
       "excerpt": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop ."
     },
     {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "date": "2026-12-23T16:30:00.000Z",
-      "excerpt": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
-    },
-    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
@@ -640,14 +672,6 @@
       "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "date": "2026-12-23T12:01:00.000Z",
       "excerpt": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of…"
-    },
-    {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
-      "date": "2026-12-23T10:00:34.000Z",
-      "excerpt": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses."
     },
     {
       "source": "Infosecurity Magazine",
@@ -722,22 +746,6 @@
       "excerpt": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 ."
     },
     {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "date": "2026-12-22T22:27:55.000Z",
-      "excerpt": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "date": "2026-12-22T21:30:16.000Z",
-      "excerpt": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
-    },
-    {
       "source": "CyberScoop",
       "sourceUrl": "https://cyberscoop.com/",
       "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
@@ -770,28 +778,12 @@
       "excerpt": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules"
     },
     {
-      "source": "CyberScoop",
-      "sourceUrl": "https://cyberscoop.com/",
-      "title": "Beijing is recruiting the engineers behind American AI",
-      "link": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-      "date": "2026-12-22T11:00:00.000Z",
-      "excerpt": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers…"
-    },
-    {
       "source": "Graham Cluley",
       "sourceUrl": "https://grahamcluley.com/",
       "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
       "date": "2026-12-22T09:36:25.000Z",
       "excerpt": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog."
-    },
-    {
-      "source": "Securelist",
-      "sourceUrl": "https://securelist.com/",
-      "title": "How I taught a fly to detect vishing emails",
-      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "date": "2026-12-22T08:00:17.000Z",
-      "excerpt": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing."
     },
     {
       "source": "SANS Internet Storm Center",
@@ -840,46 +832,6 @@
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "date": "2026-12-21T23:05:56.000Z",
       "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…"
-    },
-    {
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com/",
-      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-      "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-      "date": "2026-12-21T22:15:05.000Z",
-      "excerpt": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 ."
-    },
-    {
-      "source": "Troy Hunt",
-      "sourceUrl": "https://www.troyhunt.com/",
-      "title": "Weekly Update 535: Live From Oslo With Stefán",
-      "link": "https://www.troyhunt.com/weekly-update-535/",
-      "date": "2026-12-21T17:40:04.000Z",
-      "excerpt": "Every year - at least once - we spend some time with Stefán planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we're using AI to build code. That's the dominant"
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
-      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-      "date": "2026-12-21T16:48:41.000Z",
-      "excerpt": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks…"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-      "link": "https://isc.sans.edu/diary/rss/33644",
-      "date": "2026-12-21T12:07:47.000Z",
-      "excerpt": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
-      "source": "Schneier on Security",
-      "sourceUrl": "https://www.schneier.com/",
-      "title": "Meta Spies on Muse Conversations",
-      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "date": "2026-12-21T12:02:10.000Z",
-      "excerpt": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps,…"
     }
   ]
 }
