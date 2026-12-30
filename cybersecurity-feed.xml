@@ -5,8 +5,32 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:23:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:49:25 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</link>
+      <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/">Dark Reading</source>
+      <description>Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT&#39;s Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach. (via Dark Reading)</description>
+    </item>
+    <item>
+      <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <pubDate>Tue, 29 Dec 2026 23:17:21 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/">Krebs on Security</source>
+      <description>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we&#39;ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a… (via Krebs on Security)</description>
+    </item>
+    <item>
+      <title>Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
+      <link>https://therecord.media/wyoming-state-government-cyberattacks</link>
+      <guid isPermaLink="false">https://therecord.media/wyoming-state-government-cyberattacks</guid>
+      <pubDate>Tue, 29 Dec 2026 21:19:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>The director of Wyoming&#39;s Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.” (via The Record)</description>
+    </item>
     <item>
       <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
@@ -158,14 +182,6 @@
       <pubDate>Tue, 29 Dec 2026 13:30:00 GMT</pubDate>
       <source url="https://therecord.media/">The Record</source>
       <description>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops. (via The Record)</description>
-    </item>
-    <item>
-      <title>Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</title>
-      <link>https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</link>
-      <guid isPermaLink="false">https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</guid>
-      <pubDate>Tue, 29 Dec 2026 13:27:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected… (via The Record)</description>
     </item>
     <item>
       <title>CISO Conversations: James Blake, CISO of CISOs</title>
@@ -400,6 +416,14 @@
       <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific… (via Schneier on Security)</description>
     </item>
     <item>
+      <title>What happens after infection? A look at common C2 communication methods</title>
+      <link>https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</link>
+      <guid isPermaLink="false">https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:16 GMT</pubDate>
+      <source url="https://securelist.com/">Securelist</source>
+      <description>Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA. (via Securelist)</description>
+    </item>
+    <item>
       <title>Free open-source scanner finds AWS roles that can make themselves admin</title>
       <link>https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/</link>
       <guid isPermaLink="false">https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/</guid>
@@ -544,6 +568,14 @@
       <description>Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog. (via Graham Cluley)</description>
     </item>
     <item>
+      <title>Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM</title>
+      <link>https://securelist.com/operation-system-vulnerability-management/122477/</link>
+      <guid isPermaLink="false">https://securelist.com/operation-system-vulnerability-management/122477/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:08 GMT</pubDate>
+      <source url="https://securelist.com/">Securelist</source>
+      <description>Here&#39;s how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into. (via Securelist)</description>
+    </item>
+    <item>
       <title>2026 Wrapped: Unit 42 Insights Edition</title>
       <link>https://unit42.paloaltonetworks.com/2026-insights-wrapped/</link>
       <guid isPermaLink="false">https://unit42.paloaltonetworks.com/2026-insights-wrapped/</guid>
@@ -566,14 +598,6 @@
       <pubDate>Wed, 23 Dec 2026 22:22:29 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
       <description>AI-powered attacks are getting cheaper, but they&#39;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared… (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>Carnegie Mellon, Duke Face AI-Assisted Cyberattacks</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</link>
-      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</guid>
-      <pubDate>Wed, 23 Dec 2026 20:00:16 GMT</pubDate>
-      <source url="https://www.darkreading.com/">Dark Reading</source>
-      <description>The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come. (via Dark Reading)</description>
     </item>
     <item>
       <title>Smashing Security podcast #498: Christmas special 2026</title>
@@ -632,6 +656,14 @@
       <description>This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of… (via Schneier on Security)</description>
     </item>
     <item>
+      <title>The signed checkpoint that told two different stories: the Verus-Ethereum incident</title>
+      <link>https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/</link>
+      <guid isPermaLink="false">https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:34 GMT</pubDate>
+      <source url="https://securelist.com/">Securelist</source>
+      <description>A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses. (via Securelist)</description>
+    </item>
+    <item>
       <title>Ivanti Takes ITSM Service Offline After ARTEX Attack</title>
       <link>https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/</link>
       <guid isPermaLink="false">https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/</guid>
@@ -662,38 +694,6 @@
       <pubDate>Wed, 23 Dec 2026 03:35:12 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
       <description>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox… (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>Defending against a critical JSON.parse vulnerability in Node.js</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</guid>
-      <pubDate>Wed, 23 Dec 2026 02:43:08 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
-      <description>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog . (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)</title>
-      <link>https://isc.sans.edu/diary/rss/33652</link>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33652</guid>
-      <pubDate>Wed, 23 Dec 2026 02:00:02 GMT</pubDate>
-      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
-      <description>via SANS Internet Storm Center</description>
-    </item>
-    <item>
-      <title>Make yourself small before the holidays</title>
-      <link>https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays</link>
-      <guid isPermaLink="false">https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://news.sophos.com/">Sophos News</source>
-      <description>What NSPM-19 means for security teams outside the federal perimeter, and what to do today, over the break, and in January (via Sophos News)</description>
-    </item>
-    <item>
-      <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
-      <link>https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</link>
-      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</guid>
-      <pubDate>Tue, 22 Dec 2026 23:00:48 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/">Unit 42</source>
-      <description>Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 . (via Unit 42)</description>
     </item>
   </channel>
 </rss>

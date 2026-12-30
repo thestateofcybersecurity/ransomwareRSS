@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:23:48.068Z",
+  "updated": "2026-12-30T02:49:25.597Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -58,8 +58,8 @@
     },
     {
       "name": "Securelist",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     {
       "name": "The DFIR Report",
@@ -113,6 +113,30 @@
     }
   ],
   "items": [
+    {
+      "source": "Dark Reading",
+      "sourceUrl": "https://www.darkreading.com/",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "date": "2026-12-30T02:00:00.000Z",
+      "excerpt": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
+    },
+    {
+      "source": "Krebs on Security",
+      "sourceUrl": "https://krebsonsecurity.com/",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "date": "2026-12-29T23:17:21.000Z",
+      "excerpt": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a…"
+    },
+    {
+      "source": "The Record",
+      "sourceUrl": "https://therecord.media/",
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "date": "2026-12-29T21:19:00.000Z",
+      "excerpt": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”"
+    },
     {
       "source": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/",
@@ -264,14 +288,6 @@
       "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
       "date": "2026-12-29T13:30:00.000Z",
       "excerpt": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops."
-    },
-    {
-      "source": "The Record",
-      "sourceUrl": "https://therecord.media/",
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "date": "2026-12-29T13:27:00.000Z",
-      "excerpt": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected…"
     },
     {
       "source": "SecurityWeek",
@@ -506,6 +522,14 @@
       "excerpt": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific…"
     },
     {
+      "source": "Securelist",
+      "sourceUrl": "https://securelist.com/",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "date": "2026-12-28T11:00:16.000Z",
+      "excerpt": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA."
+    },
+    {
       "source": "Help Net Security",
       "sourceUrl": "https://www.helpnetsecurity.com/",
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
@@ -650,6 +674,14 @@
       "excerpt": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog."
     },
     {
+      "source": "Securelist",
+      "sourceUrl": "https://securelist.com/",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "date": "2026-12-24T08:00:08.000Z",
+      "excerpt": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into."
+    },
+    {
       "source": "Unit 42",
       "sourceUrl": "https://unit42.paloaltonetworks.com/",
       "title": "2026 Wrapped: Unit 42 Insights Edition",
@@ -672,14 +704,6 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
       "date": "2026-12-23T22:22:29.000Z",
       "excerpt": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared…"
-    },
-    {
-      "source": "Dark Reading",
-      "sourceUrl": "https://www.darkreading.com/",
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "date": "2026-12-23T20:00:16.000Z",
-      "excerpt": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
     },
     {
       "source": "Graham Cluley",
@@ -738,6 +762,14 @@
       "excerpt": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of…"
     },
     {
+      "source": "Securelist",
+      "sourceUrl": "https://securelist.com/",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "date": "2026-12-23T10:00:34.000Z",
+      "excerpt": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses."
+    },
+    {
       "source": "Infosecurity Magazine",
       "sourceUrl": "https://www.infosecurity-magazine.com/",
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
@@ -768,38 +800,6 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
       "date": "2026-12-23T03:35:12.000Z",
       "excerpt": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox…"
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/",
-      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-      "date": "2026-12-23T02:43:08.000Z",
-      "excerpt": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog ."
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/",
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33652",
-      "date": "2026-12-23T02:00:02.000Z",
-      "excerpt": ""
-    },
-    {
-      "source": "Sophos News",
-      "sourceUrl": "https://news.sophos.com/",
-      "title": "Make yourself small before the holidays",
-      "link": "https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays",
-      "date": "2026-12-23T00:00:00.000Z",
-      "excerpt": "What NSPM-19 means for security teams outside the federal perimeter, and what to do today, over the break, and in January"
-    },
-    {
-      "source": "Unit 42",
-      "sourceUrl": "https://unit42.paloaltonetworks.com/",
-      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "date": "2026-12-22T23:00:48.000Z",
-      "excerpt": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 ."
     }
   ]
 }
