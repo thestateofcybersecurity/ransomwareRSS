@@ -5,8 +5,64 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 18:34:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:31:41 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+      <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Intelligence and security agencies specify four cryptologic algorithms that need attention now</title>
+      <link>https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades</link>
+      <guid isPermaLink="false">https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption. (via The Record)</description>
+    </item>
+    <item>
+      <title>Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn</title>
+      <link>https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/</link>
+      <guid isPermaLink="false">https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+      <source url="https://cyberscoop.com/">CyberScoop</source>
+      <description>The call for action comes weeks after an earlier warning, with agencies this time listing specific algorithms that need faster migration. The post Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn appeared first on CyberScoop . (via CyberScoop)</description>
+    </item>
+    <item>
+      <title>Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails</title>
+      <link>https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/</link>
+      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:43 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/">Unit 42</source>
+      <description>Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 . (via Unit 42)</description>
+    </item>
+    <item>
+      <title>Snap to pay $350 million and make sweeping changes in deal over child safety harms</title>
+      <link>https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement</link>
+      <guid isPermaLink="false">https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement</guid>
+      <pubDate>Wed, 30 Dec 2026 20:52:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors. (via The Record)</description>
+    </item>
+    <item>
+      <title>Rhode Island cancels New Year court dates after cyberattack</title>
+      <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
+      <guid isPermaLink="false">https://therecord.media/rhode-island-cancels-court-dates-after-incident</guid>
+      <pubDate>Wed, 30 Dec 2026 19:55:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. (via The Record)</description>
+    </item>
+    <item>
+      <title>Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand</title>
+      <link>https://therecord.media/singapore-cyberattacks-hiv-ai</link>
+      <guid isPermaLink="false">https://therecord.media/singapore-cyberattacks-hiv-ai</guid>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
+      <source url="https://therecord.media/">The Record</source>
+      <description>A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country. (via The Record)</description>
+    </item>
     <item>
       <title>CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</title>
       <link>https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/</link>
@@ -86,14 +142,6 @@
       <pubDate>Wed, 30 Dec 2026 13:10:18 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
       <description>Attackers don&#39;t always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
-      <title>AI agents breached dozens of systems in Uzbekistan hacking campaign</title>
-      <link>https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan</link>
-      <guid isPermaLink="false">https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research. (via The Record)</description>
     </item>
     <item>
       <title>26-year-old Linux glibc flaw gives hackers root on most distros</title>
@@ -245,31 +293,7 @@
       <guid isPermaLink="false">https://danielmiessler.com/blog/two-files-run-our-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</guid>
       <pubDate>Tue, 29 Dec 2026 21:30:00 GMT</pubDate>
       <source url="https://danielmiessler.com/">Daniel Miessler</source>
-      <description>A diagram of LifeOS: the Constitution and Preferences files in the middle feed the ISA, the Development skill and Assay/images/two-files-run-our-ai.webp/images/two-files-run-our-ai.webp Hey, Kai here. This week Lauren @poteto posted about three… (via Daniel Miessler)</description>
-    </item>
-    <item>
-      <title>Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
-      <link>https://therecord.media/wyoming-state-government-cyberattacks</link>
-      <guid isPermaLink="false">https://therecord.media/wyoming-state-government-cyberattacks</guid>
-      <pubDate>Tue, 29 Dec 2026 21:19:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>The director of Wyoming&#39;s Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.” (via The Record)</description>
-    </item>
-    <item>
-      <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:36:45 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
-      <title>Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
-      <link>https://therecord.media/playstation-privacy-policy-ai</link>
-      <guid isPermaLink="false">https://therecord.media/playstation-privacy-policy-ai</guid>
-      <pubDate>Tue, 29 Dec 2026 19:45:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence. (via The Record)</description>
+      <description>Hey, Kai here. This week Lauren (@poteto) posted about three skills for running a project: design principles, project goals and empirical research. Daniel asked why they were skills, when they could be the default for all the work an AI does: We use plenty of skills. Daniel has… (via Daniel Miessler)</description>
     </item>
     <item>
       <title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
@@ -294,14 +318,6 @@
       <pubDate>Tue, 29 Dec 2026 17:34:19 GMT</pubDate>
       <source url="https://cyberscoop.com/">CyberScoop</source>
       <description>As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop . (via CyberScoop)</description>
-    </item>
-    <item>
-      <title>Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</title>
-      <link>https://therecord.media/starlink-hack-vienna-students</link>
-      <guid isPermaLink="false">https://therecord.media/starlink-hack-vienna-students</guid>
-      <pubDate>Tue, 29 Dec 2026 16:45:00 GMT</pubDate>
-      <source url="https://therecord.media/">The Record</source>
-      <description>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX. (via The Record)</description>
     </item>
     <item>
       <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
@@ -472,14 +488,6 @@
       <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific… (via Schneier on Security)</description>
     </item>
     <item>
-      <title>What happens after infection? A look at common C2 communication methods</title>
-      <link>https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</link>
-      <guid isPermaLink="false">https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:00:16 GMT</pubDate>
-      <source url="https://securelist.com/">Securelist</source>
-      <description>Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA. (via Securelist)</description>
-    </item>
-    <item>
       <title>Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling</title>
       <link>https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</link>
       <guid isPermaLink="false">https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling</guid>
@@ -501,7 +509,7 @@
       <guid isPermaLink="false">https://danielmiessler.com/blog/two-ai-rules-for-2027?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</guid>
       <pubDate>Sat, 26 Dec 2026 19:39:35 GMT</pubDate>
       <source url="https://danielmiessler.com/">Daniel Miessler</source>
-      <description>Charcoal cutaway of one purple machine finishing two buildings: a collapsing shack with bare earth beneath it and someone lounging on its roof, and a soaring cathedral above underground rooms full of models where a person works by… (via Daniel Miessler)</description>
+      <description>New rules I hope people understand for 2027: Not everything generated by AI is &#39;AI Slop&#39; Not everything coded with AI is &#39;Vibe Coding&#39; Slop means low-quality. If it&#39;s low quality AI then that&#39;s slop. If it&#39;s high-quality and AI that&#39;s just content. Vibe Coding doesn&#39;t mean it… (via Daniel Miessler)</description>
     </item>
     <item>
       <title>Directly Responsible Agents</title>
@@ -509,7 +517,7 @@
       <guid isPermaLink="false">https://danielmiessler.com/blog/directly-responsible-agents?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</guid>
       <pubDate>Sat, 26 Dec 2026 17:40:00 GMT</pubDate>
       <source url="https://danielmiessler.com/">Daniel Miessler</source>
-      <description>A charcoal sketch of a round stone courtyard split into four walled quarters, a purple lantern-headed machine tending one thing in each beside a tall measuring post, and one human in a brown coat at the center holding an approval stamp over a… (via Daniel Miessler)</description>
+      <description>I&#39;ve been trying to figure out what to call the way I&#39;m starting to run parts of my business with AI, and I think I finally have a name for it. Directly Responsible Agents, or DRAs. I&#39;ve been thinking about this for a while. In AI&#39;s Predictable Path, back in December of 2023, I… (via Daniel Miessler)</description>
     </item>
     <item>
       <title>Two Kinds of Taste</title>
@@ -517,7 +525,7 @@
       <guid isPermaLink="false">https://danielmiessler.com/blog/two-kinds-of-taste?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=website</guid>
       <pubDate>Fri, 25 Dec 2026 22:19:11 GMT</pubDate>
       <source url="https://danielmiessler.com/">Daniel Miessler</source>
-      <description>Charcoal sketch of a giant tree whose leaves are trimmed into perfect shapes by purple robot arms, while below, among roots filled with scenes from one life, a person kneels holding a new seedling/images/two-kinds-of-taste.webp/images/two-kinds-of-taste.webp A quick thought on… (via Daniel Miessler)</description>
+      <description>A quick thought on &quot;taste&quot; and how much of a moat it is or isn&#39;t. Taste for what looks good in terms of a video game scene, or a web design, or the tone of an essay…I think will be solved pretty quickly.Let&#39;s call that most instances of taste people are talking about when they… (via Daniel Miessler)</description>
     </item>
     <item>
       <title>Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</title>
@@ -598,38 +606,6 @@
       <pubDate>Thu, 24 Dec 2026 08:58:37 GMT</pubDate>
       <source url="https://grahamcluley.com/">Graham Cluley</source>
       <description>Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog. (via Graham Cluley)</description>
-    </item>
-    <item>
-      <title>Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM</title>
-      <link>https://securelist.com/operation-system-vulnerability-management/122477/</link>
-      <guid isPermaLink="false">https://securelist.com/operation-system-vulnerability-management/122477/</guid>
-      <pubDate>Thu, 24 Dec 2026 08:00:08 GMT</pubDate>
-      <source url="https://securelist.com/">Securelist</source>
-      <description>Here&#39;s how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into. (via Securelist)</description>
-    </item>
-    <item>
-      <title>2026 Wrapped: Unit 42 Insights Edition</title>
-      <link>https://unit42.paloaltonetworks.com/2026-insights-wrapped/</link>
-      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/2026-insights-wrapped/</guid>
-      <pubDate>Wed, 23 Dec 2026 23:00:36 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/">Unit 42</source>
-      <description>Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 . (via Unit 42)</description>
-    </item>
-    <item>
-      <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
-      <guid isPermaLink="false">https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</guid>
-      <pubDate>Wed, 23 Dec 2026 22:22:29 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/">Microsoft Security Blog</source>
-      <description>AI-powered attacks are getting cheaper, but they&#39;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared… (via Microsoft Security Blog)</description>
-    </item>
-    <item>
-      <title>Smashing Security podcast #498: Christmas special 2026</title>
-      <link>https://grahamcluley.com/smashing-security-podcast-498/</link>
-      <guid isPermaLink="false">https://grahamcluley.com/smashing-security-podcast-498/</guid>
-      <pubDate>Wed, 23 Dec 2026 19:15:37 GMT</pubDate>
-      <source url="https://grahamcluley.com/">Graham Cluley</source>
-      <description>It&#39;s the Smashing Security Christmas special, and it&#39;s also the show&#39;s 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead. Lianne Potter and Geoff White add entries to the Bletchley English Dictionary, mangle… (via Graham Cluley)</description>
     </item>
   </channel>
 </rss>
