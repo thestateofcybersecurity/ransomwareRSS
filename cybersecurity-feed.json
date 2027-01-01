@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:59:22.330Z",
+  "updated": "2027-01-01T20:56:04.466Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -58,8 +58,8 @@
     },
     {
       "name": "Securelist",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     {
       "name": "The DFIR Report",
@@ -113,6 +113,22 @@
     }
   ],
   "items": [
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "date": "2027-01-01T13:31:39.000Z",
+      "excerpt": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "date": "2027-01-01T13:20:57.000Z",
+      "excerpt": "Introduction"
+    },
     {
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
@@ -458,14 +474,6 @@
       "excerpt": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "date": "2026-12-30T15:26:18.000Z",
-      "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
-    },
-    {
       "source": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/",
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -672,6 +680,14 @@
       "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
       "date": "2026-12-28T12:03:41.000Z",
       "excerpt": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific…"
+    },
+    {
+      "source": "Securelist",
+      "sourceUrl": "https://securelist.com/",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "date": "2026-12-28T11:00:16.000Z",
+      "excerpt": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA."
     },
     {
       "source": "Sophos News",

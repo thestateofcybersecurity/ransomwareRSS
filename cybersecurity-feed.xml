@@ -5,8 +5,24 @@
     <description>One feed for cybersecurity news: headlines from 8+ trusted newsrooms, research teams, and practitioner blogs, merged hourly. Full articles at the original publishers.</description>
     <link>https://www.cybersecurityalphabetsoup.com/news/</link>
     <atom:link href="https://thestateofcybersecurity.github.io/ransomwareRSS/cybersecurity-feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 12:59:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:56:04 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>New iOS exploit kit &quot;d0wnp0ur&quot; targets iPhones to steal session cookies</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/</link>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/</guid>
+      <pubDate>Fri, 01 Jan 2027 13:31:39 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
+      <description>A new iOS 27 exploit kit named &quot;d0wnp0ur&quot; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...] (via BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)</title>
+      <link>https://isc.sans.edu/diary/rss/33666</link>
+      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33666</guid>
+      <pubDate>Fri, 01 Jan 2027 13:20:57 GMT</pubDate>
+      <source url="https://isc.sans.edu/">SANS Internet Storm Center</source>
+      <description>Introduction (via SANS Internet Storm Center)</description>
+    </item>
     <item>
       <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
       <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
@@ -352,14 +368,6 @@
       <description>All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! (via SANS Internet Storm Center)</description>
     </item>
     <item>
-      <title>Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</link>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:26:18 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/">BleepingComputer</source>
-      <description>An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...] (via BleepingComputer)</description>
-    </item>
-    <item>
       <title>Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates</title>
       <link>https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation</link>
       <guid isPermaLink="false">https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation</guid>
@@ -566,6 +574,14 @@
       <pubDate>Mon, 28 Dec 2026 12:03:41 GMT</pubDate>
       <source url="https://www.schneier.com/">Schneier on Security</source>
       <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific… (via Schneier on Security)</description>
+    </item>
+    <item>
+      <title>What happens after infection? A look at common C2 communication methods</title>
+      <link>https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</link>
+      <guid isPermaLink="false">https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:16 GMT</pubDate>
+      <source url="https://securelist.com/">Securelist</source>
+      <description>Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA. (via Securelist)</description>
     </item>
     <item>
       <title>Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling</title>
