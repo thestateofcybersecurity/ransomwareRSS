@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:22:09.277Z",
+  "updated": "2027-01-02T16:28:56.890Z",
   "sources": [
     {
       "name": "BleepingComputer",
@@ -114,12 +114,68 @@
   ],
   "items": [
     {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "date": "2027-01-02T16:04:44.000Z",
+      "excerpt": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]"
+    },
+    {
+      "source": "Schneier on Security",
+      "sourceUrl": "https://www.schneier.com/",
+      "title": "I Was on Lex Fridman’s Podcast",
+      "link": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "date": "2027-01-02T15:56:14.000Z",
+      "excerpt": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ). We talked about cryptography, AI, hacking…many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long,…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "date": "2027-01-02T15:34:53.000Z",
+      "excerpt": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin…"
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/",
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "date": "2027-01-02T15:11:21.000Z",
+      "excerpt": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "date": "2027-01-02T12:30:52.000Z",
+      "excerpt": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "date": "2027-01-02T12:25:16.000Z",
+      "excerpt": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a…"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "date": "2027-01-02T12:00:38.000Z",
+      "excerpt": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those…"
+    },
+    {
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
       "date": "2027-01-02T01:52:58.000Z",
-      "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit…"
+      "excerpt": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur, a…"
     },
     {
       "source": "Schneier on Security",
@@ -168,38 +224,6 @@
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "date": "2027-01-01T10:32:44.000Z",
       "excerpt": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "date": "2027-01-01T07:02:29.000Z",
-      "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "date": "2027-01-01T06:54:38.000Z",
-      "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "date": "2027-01-01T05:47:13.000Z",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its…"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "date": "2027-01-01T02:03:26.000Z",
-      "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up…"
     },
     {
       "source": "BleepingComputer",
@@ -418,14 +442,6 @@
       "excerpt": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could…"
     },
     {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "date": "2026-12-30T22:47:28.000Z",
-      "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]"
-    },
-    {
       "source": "The Record",
       "sourceUrl": "https://therecord.media/",
       "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
@@ -464,14 +480,6 @@
       "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
       "date": "2026-12-30T17:34:33.000Z",
       "excerpt": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek ."
-    },
-    {
-      "source": "BleepingComputer",
-      "sourceUrl": "https://www.bleepingcomputer.com/",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "date": "2026-12-30T16:31:42.000Z",
-      "excerpt": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]"
     },
     {
       "source": "SANS Internet Storm Center",
